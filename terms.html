@@ -1,383 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PrizeLoop Terms of Service - Rules and conditions for using the PrizeLoop application.">
-  <meta name="author" content="Amer Saleemi">
-  <title>Terms of Service - PrizeLoop</title>
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: #0a0e1a;
-      color: #cbd5e1;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 14px;
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 40px 20px 60px;
-    }
-
-    .header {
-      margin-bottom: 32px;
-    }
-
-    .title {
-      color: #f8fafc;
-      font-size: 32px;
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 6px;
-    }
-
-    .last-updated {
-      color: #94a3b8;
-      font-size: 12px;
-      font-style: italic;
-    }
-
-    .card {
-      background-color: rgba(16, 36, 54, 0.94);
-      border: 1px solid rgba(96, 165, 250, 0.18);
-      border-radius: 16px;
-      padding: 16px;
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      color: #e2e8f0;
-      font-size: 18px;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .subsection-title {
-      color: #cbd5e1;
-      font-size: 15px;
-      font-weight: 700;
-      margin-top: 12px;
-      margin-bottom: 8px;
-    }
-
-    .body-text {
-      color: #cbd5e1;
-      font-size: 14px;
-      line-height: 20px;
-      margin-bottom: 8px;
-    }
-
-    .bullet-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 4px 0;
-    }
-
-    .bullet-list li {
-      color: #cbd5e1;
-      font-size: 14px;
-      line-height: 20px;
-      padding-left: 12px;
-      margin-bottom: 4px;
-    }
-
-    .bullet-list li::before {
-      content: "\2022";
-      margin-right: 8px;
-    }
-
-    a {
-      color: #3b82f6;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 480px) {
-      .container {
-        padding: 24px 16px 40px;
-      }
-
-      .title {
-        font-size: 26px;
-      }
-
-      .section-title {
-        font-size: 16px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrizeLoop Terms of Service</title>
+<meta name="description" content="The Terms of Service for the PrizeLoop app.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+</style>
 </head>
 <body>
-  <div class="container">
-    <div class="header">
-      <h1 class="title">Terms of Service</h1>
-      <p class="last-updated">Last updated: April 2026</p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">1. Acceptance of Terms</h2>
-      <p class="body-text">
-        By accessing and using the PrizeLoop application (the "Service"), you agree to be bound by these Terms of
-        Service (the "Terms"). If you do not agree to any part of these Terms, you may not use the Service.
-      </p>
-      <p class="body-text">
-        PrizeLoop ("Company", "we", "us", or "our") is operated by Amer Saleemi. We reserve the right to modify these Terms at any time. Your
-        continued use of the Service after such modification constitutes your acceptance of the updated Terms. We
-        will notify you of significant changes via the Service or by email.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">2. Eligibility Requirements</h2>
-      <p class="body-text">
-        You must be at least 18 years old and a legal resident of the United States (excluding Florida, New York,
-        Rhode Island, Montana, Connecticut, California, and New Jersey) to use the Service. By using PrizeLoop, you
-        represent and warrant that you meet these eligibility requirements.
-      </p>
-      <p class="body-text">
-        You are responsible for complying with all applicable laws and regulations in your jurisdiction. You may not
-        use the Service if you are legally prohibited from participating in sweepstakes or gambling-related activities
-        in your jurisdiction.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">3. Account and Anonymous ID</h2>
-      <p class="body-text">
-        No account registration is required to play the game. However, you will be assigned an anonymous session
-        identifier to track your entries and gameplay within a drawing session.
-      </p>
-      <p class="body-text">
-        If you win, you will be required to create an account and provide personal information including your full
-        name, email address, date of birth, government-issued ID, and PayPal account details for identity verification
-        and prize payout.
-      </p>
-      <p class="body-text">
-        You are solely responsible for the security of any information associated with your account. You agree to
-        notify us immediately of any unauthorized use of your account or any other security breach.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">4. Prohibited Conduct</h2>
-      <p class="body-text">
-        You agree not to engage in any of the following prohibited conduct while using the Service:
-      </p>
-
-      <h3 class="subsection-title">Fraud and Abuse:</h3>
-      <ul class="bullet-list">
-        <li>Create multiple accounts or attempt to manipulate the entry or drawing system</li>
-        <li>Use bots, scripts, automated tools, or other software to gain unfair advantage</li>
-        <li>Attempt identity fraud or use another person's identity or information</li>
-        <li>Engage in collusion with other users or employees to manipulate outcomes</li>
-      </ul>
-
-      <h3 class="subsection-title">Geographic Restrictions:</h3>
-      <ul class="bullet-list">
-        <li>Use a Virtual Private Network (VPN), proxy, or other means to circumvent geographic restrictions or IP-based eligibility checks</li>
-        <li>Misrepresent your geographic location or state of residence</li>
-        <li>Access the Service from an excluded state or jurisdiction</li>
-      </ul>
-
-      <h3 class="subsection-title">Service Interference:</h3>
-      <ul class="bullet-list">
-        <li>Attempt to gain unauthorized access to the Service, its servers, or systems</li>
-        <li>Reverse engineer, decompile, or attempt to discover the source code or algorithms</li>
-        <li>Introduce viruses, malware, or harmful code into the Service</li>
-        <li>Interfere with or disrupt the normal operation of the Service or its servers</li>
-      </ul>
-
-      <h3 class="subsection-title">Violation Consequences:</h3>
-      <p class="body-text">
-        Any violation of these prohibited conduct rules may result in:
-      </p>
-      <ul class="bullet-list">
-        <li>Immediate termination of your access to the Service</li>
-        <li>Forfeiture of any prizes or winnings</li>
-        <li>Legal action and pursuit of damages</li>
-        <li>Reporting to law enforcement if appropriate</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">5. Intellectual Property Rights</h2>
-      <p class="body-text">
-        All content, features, and functionality of the Service, including but not limited to software, text, graphics,
-        logos, and user interfaces, are the exclusive property of PrizeLoop or its licensors and are protected by
-        copyright, trademark, and other intellectual property laws.
-      </p>
-      <p class="body-text">
-        You are granted a limited, non-exclusive, non-transferable license to use the Service solely for your personal,
-        non-commercial use. You may not reproduce, distribute, transmit, display, or otherwise exploit any content
-        without our prior written permission.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">6. Disclaimer of Warranties</h2>
-      <p class="body-text">
-        THE SERVICE AND ALL CONTENT ARE PROVIDED ON AN "AS-IS" AND "AS-AVAILABLE" BASIS WITHOUT ANY WARRANTIES OF ANY
-        KIND, EITHER EXPRESS OR IMPLIED.
-      </p>
-      <p class="body-text">
-        WE DISCLAIM ALL WARRANTIES INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-        PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
-      </p>
-      <p class="body-text">
-        WE DO NOT WARRANT THAT:
-      </p>
-      <ul class="bullet-list">
-        <li>The Service will be uninterrupted, timely, secure, or error-free</li>
-        <li>Any defects or errors will be corrected</li>
-        <li>The Service will meet your requirements or expectations</li>
-        <li>Your use will be successful or achieve desired results</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">7. Limitation of Liability</h2>
-      <p class="body-text">
-        TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL AMER SALEEMI, THE OPERATOR OF PRIZELOOP,
-        OR HIS AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES,
-        INCLUDING LOST PROFITS, LOST REVENUE, LOST DATA, OR LOST OPPORTUNITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-        DAMAGES.
-      </p>
-      <p class="body-text">
-        EXCEPT AS REQUIRED BY LAW, OUR TOTAL LIABILITY UNDER THESE TERMS SHALL NOT EXCEED THE GREATER OF: (A) THE TOTAL
-        AMOUNT YOU HAVE PAID TO US, OR (B) ONE HUNDRED DOLLARS ($100).
-      </p>
-      <p class="body-text">
-        SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OF LIABILITY, SO THIS LIMITATION MAY NOT APPLY TO YOU.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">8. Dispute Resolution and Arbitration</h2>
-
-      <h3 class="subsection-title">Informal Resolution:</h3>
-      <p class="body-text">
-        Before initiating any legal proceeding, you agree to attempt to resolve any dispute informally by contacting us
-        in writing.
-      </p>
-
-      <h3 class="subsection-title">Binding Arbitration:</h3>
-      <p class="body-text">
-        Any dispute, claim, or controversy arising from or relating to these Terms or the Service shall be settled by
-        binding arbitration administered by the American Arbitration Association in accordance with its rules. The
-        arbitration shall be conducted in Austin, Texas.
-      </p>
-      <p class="body-text">
-        Each party shall bear its own attorney's fees and costs, except as otherwise required by law. The arbitration
-        award shall be final and binding and may be entered in any court of competent jurisdiction.
-      </p>
-
-      <h3 class="subsection-title">Class Action Waiver:</h3>
-      <p class="body-text">
-        You agree that any arbitration or court proceeding shall be conducted on an individual basis. You waive your
-        right to participate in any class action or collective action against PrizeLoop.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">9. Indemnification</h2>
-      <p class="body-text">
-        You agree to indemnify, defend, and hold harmless PrizeLoop and its officers, directors, employees, and
-        agents from any and all claims, damages, liabilities, costs, and expenses (including attorney's fees) arising
-        from:
-      </p>
-      <ul class="bullet-list">
-        <li>Your use of the Service</li>
-        <li>Your violation of these Terms</li>
-        <li>Your infringement of any intellectual property rights</li>
-        <li>Any harm caused by your conduct or actions</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">10. Third-Party Services</h2>
-      <p class="body-text">
-        The Service may integrate with third-party services including PayPal (for payments), Vouched (for identity
-        verification), and advertising networks (for rewarded ads). Your use of these services is subject to their
-        respective terms of service and privacy policies.
-      </p>
-      <p class="body-text">
-        PrizeLoop is not responsible for the conduct, performance, or policies of third-party services. We make no
-        warranties regarding third-party services and shall not be liable for any issues arising from their use.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">11. Termination</h2>
-      <p class="body-text">
-        We may suspend or terminate your access to the Service at any time, with or without cause, and with or without
-        notice. Upon termination, your right to use the Service immediately ceases.
-      </p>
-      <p class="body-text">
-        We may terminate your access if we determine that you have violated these Terms, engaged in prohibited conduct,
-        or pose a risk to the Service or other users.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">12. Modifications to Service</h2>
-      <p class="body-text">
-        We reserve the right to modify, suspend, or discontinue the Service (or any portion thereof) at any time, with
-        or without notice. We shall not be liable for any modifications or discontinuance of the Service.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">13. Governing Law</h2>
-      <p class="body-text">
-        These Terms are governed by and construed in accordance with the laws of the State of Texas, without regard
-        to its conflict of laws principles. You agree to submit to the exclusive jurisdiction of the state and federal
-        courts located in Austin, Texas for the resolution of any disputes (subject to the binding arbitration
-        clause above).
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">14. Severability</h2>
-      <p class="body-text">
-        If any provision of these Terms is found to be invalid or unenforceable, such provision shall be modified to the
-        minimum extent necessary to make it valid and enforceable, or if such modification is not possible, it shall be
-        severed. All other provisions shall remain in full force and effect.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">15. Entire Agreement</h2>
-      <p class="body-text">
-        These Terms, together with the Privacy Policy and Official Rules, constitute the entire agreement between you and
-        PrizeLoop regarding your use of the Service and supersede all prior and contemporaneous agreements and
-        understandings.
-      </p>
-    </div>
-
-    <div class="card">
-      <h2 class="section-title">16. Contact Information</h2>
-      <p class="body-text">
-        If you have any questions about these Terms of Service, or if you wish to report violations or issues, please
-        contact us at:
-      </p>
-      <ul class="bullet-list">
-        <li>Email: <a href="mailto:timeofnothing@gmail.com">timeofnothing@gmail.com</a></li>
-        <li>Operated by: Amer Saleemi</li>
-        <li>Jurisdiction: Austin, Texas</li>
-      </ul>
-    </div>
-  </div>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Home</a><a href="rules.html">Official Rules</a><a href="terms.html" aria-current="page">Terms</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Terms of Service</h1>
+<p class="updated">Last updated: October 2026</p>
+<h2>1. Acceptance of Terms</h2>
+<p>By accessing and using the PrizeLoop application (the &quot;Service&quot;), you agree to be bound by these Terms of Service (the &quot;Terms&quot;). If you do not agree to any part of these Terms, you may not use the Service.</p>
+<p>PrizeLoop (&quot;Company&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is operated by Amer Saleemi. We reserve the right to modify these Terms at any time. Your continued use of the Service after such modification constitutes your acceptance of the updated Terms. We will notify you of significant changes via the Service or by email.</p>
+<h2>2. Eligibility Requirements</h2>
+<p>You must be at least 18 years old and a legal resident of the United States (excluding Florida, New York, Rhode Island, Montana, Connecticut, California, and New Jersey) to use the Service. By using PrizeLoop, you represent and warrant that you meet these eligibility requirements.</p>
+<p>You are responsible for complying with all applicable laws and regulations in your jurisdiction. You may not use the Service if you are legally prohibited from participating in sweepstakes or gambling-related activities in your jurisdiction.</p>
+<h2>3. Account and Anonymous ID</h2>
+<p>No account registration is required to play the game. However, you will be assigned an anonymous session identifier to track your entries and gameplay within a drawing session.</p>
+<p>If you win, PrizeLoop may ask you to provide your full name, email address, date of birth, and a secure hosted identity check for manual identity and eligibility review. PrizeLoop does not collect or store government-ID images in the app or by email. Approved winnings are combined by player and a payment is arranged using the contact information you provide; no specific payment service is promised.</p>
+<p>You are solely responsible for the security of any information associated with your account. You agree to notify us immediately of any unauthorized use of your account or any other security breach.</p>
+<h2>4. Prohibited Conduct</h2>
+<p>You agree not to engage in any of the following prohibited conduct while using the Service:</p>
+<h3>Fraud and Abuse:</h3>
+<ul><li>Create multiple accounts or attempt to manipulate the entry or drawing system</li><li>Use bots, scripts, automated tools, or other software to gain unfair advantage</li><li>Attempt identity fraud or use another person&#x27;s identity or information</li><li>Engage in collusion with other users or employees to manipulate outcomes</li></ul>
+<h3>Geographic Restrictions:</h3>
+<ul><li>Use a Virtual Private Network (VPN), proxy, or other means to circumvent geographic restrictions or IP-based eligibility checks</li><li>Misrepresent your geographic location or state of residence</li><li>Access the Service from an excluded state or jurisdiction</li></ul>
+<h3>Service Interference:</h3>
+<ul><li>Attempt to gain unauthorized access to the Service, its servers, or systems</li><li>Reverse engineer, decompile, or attempt to discover the source code or algorithms</li><li>Introduce viruses, malware, or harmful code into the Service</li><li>Interfere with or disrupt the normal operation of the Service or its servers</li></ul>
+<h3>Violation Consequences:</h3>
+<p>Any violation of these prohibited conduct rules may result in:</p>
+<ul><li>Immediate termination of your access to the Service</li><li>Forfeiture of any prizes or winnings</li><li>Legal action and pursuit of damages</li><li>Reporting to law enforcement if appropriate</li></ul>
+<h2>5. Intellectual Property Rights</h2>
+<p>All content, features, and functionality of the Service, including but not limited to software, text, graphics, logos, and user interfaces, are the exclusive property of PrizeLoop or its licensors and are protected by copyright, trademark, and other intellectual property laws.</p>
+<p>You are granted a limited, non-exclusive, non-transferable license to use the Service solely for your personal, non-commercial use. You may not reproduce, distribute, transmit, display, or otherwise exploit any content without our prior written permission.</p>
+<h2>6. Disclaimer of Warranties</h2>
+<p>THE SERVICE AND ALL CONTENT ARE PROVIDED ON AN &quot;AS-IS&quot; AND &quot;AS-AVAILABLE&quot; BASIS WITHOUT ANY WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED.</p>
+<p>WE DISCLAIM ALL WARRANTIES INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.</p>
+<p>WE DO NOT WARRANT THAT:</p>
+<ul><li>The Service will be uninterrupted, timely, secure, or error-free</li><li>Any defects or errors will be corrected</li><li>The Service will meet your requirements or expectations</li><li>Your use will be successful or achieve desired results</li></ul>
+<h2>7. Limitation of Liability</h2>
+<p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL PRIZELOOP OR ITS AUTHORIZED REPRESENTATIVES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS, LOST REVENUE, LOST DATA, OR LOST OPPORTUNITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+<p>EXCEPT AS REQUIRED BY LAW, OUR TOTAL LIABILITY UNDER THESE TERMS SHALL NOT EXCEED THE GREATER OF: (A) THE TOTAL AMOUNT YOU HAVE PAID TO US, OR (B) ONE HUNDRED DOLLARS ($100).</p>
+<p>SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OF LIABILITY, SO THIS LIMITATION MAY NOT APPLY TO YOU.</p>
+<h2>8. Dispute Resolution and Arbitration</h2>
+<h3>Informal Resolution:</h3>
+<p>Before initiating any legal proceeding, you agree to attempt to resolve any dispute informally by contacting us in writing.</p>
+<h3>Binding Arbitration:</h3>
+<p>Any dispute, claim, or controversy arising from or relating to these Terms or the Service shall be settled by binding arbitration administered by the American Arbitration Association in accordance with its rules. The arbitration shall be conducted in Austin, Texas. Each party shall bear its own attorney&#x27;s fees and costs, except as otherwise required by law. The arbitration award shall be final and binding and may be entered in any court of competent jurisdiction.</p>
+<h3>Class Action Waiver:</h3>
+<p>You agree that any arbitration or court proceeding shall be conducted on an individual basis. You waive your right to participate in any class action or collective action against PrizeLoop.</p>
+<h2>9. Indemnification</h2>
+<p>You agree to indemnify, defend, and hold harmless PrizeLoop and its officers, directors, employees, and agents from any and all claims, damages, liabilities, costs, and expenses (including attorney&#x27;s fees) arising from:</p>
+<ul><li>Your use of the Service</li><li>Your violation of these Terms</li><li>Your infringement of any intellectual property rights</li><li>Any harm caused by your conduct or actions</li></ul>
+<h2>10. Third-Party Services</h2>
+<p>The Service currently uses Google AdMob for optional rewarded advertisements. If PrizeLoop adds a third-party identity-verification or payment provider, the applicable terms and privacy disclosures will be updated before that provider receives participant data.</p>
+<p>PrizeLoop is not responsible for the conduct, performance, or policies of third-party services. We make no warranties regarding third-party services and shall not be liable for any issues arising from their use.</p>
+<h2>11. Termination</h2>
+<p>We may suspend or terminate your access to the Service at any time, with or without cause, and with or without notice. Upon termination, your right to use the Service immediately ceases.</p>
+<p>We may terminate your access if we determine that you have violated these Terms, engaged in prohibited conduct, or pose a risk to the Service or other users.</p>
+<h2>12. Modifications to Service</h2>
+<p>We reserve the right to modify, suspend, or discontinue the Service (or any portion thereof) at any time, with or without notice. We shall not be liable for any modifications or discontinuance of the Service.</p>
+<h2>13. Governing Law</h2>
+<p>These Terms are governed by and construed in accordance with the laws of the State of Texas, without regard to its conflict of laws principles. You agree to submit to the exclusive jurisdiction of the state and federal courts located in Austin, Texas for the resolution of any disputes (subject to the binding arbitration clause above).</p>
+<h2>14. Severability</h2>
+<p>If any provision of these Terms is found to be invalid or unenforceable, such provision shall be modified to the minimum extent necessary to make it valid and enforceable, or if such modification is not possible, it shall be severed. All other provisions shall remain in full force and effect.</p>
+<h2>15. Entire Agreement</h2>
+<p>These Terms, together with the Privacy Policy and Official Rules, constitute the entire agreement between you and PrizeLoop regarding your use of the Service and supersede all prior and contemporaneous agreements and understandings.</p>
+<h2>16. Contact Information</h2>
+<p>If you have any questions about these Terms of Service, or if you wish to report violations or issues, please contact us at:</p>
+<ul><li>Email: timeofnothing@gmail.com</li></ul>
+</main>
+<footer><p>No purchase necessary. Must be 18 or older and in an eligible U.S. location. Void where prohibited. Apple is not a sponsor of, or involved in, these sweepstakes.</p><p>PrizeLoop is operated by Amer Saleemi. <a href="rules.html">Official Rules</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p></footer>
 </body>
 </html>
