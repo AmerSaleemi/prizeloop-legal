@@ -31,10 +31,13 @@ li{margin:4px 0}
 .steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
 .steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
 footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+nav.languages{flex-basis:100%}
+nav.languages a{font-size:14px}
 </style>
 </head>
 <body>
-<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Home</a><a href="rules.html" aria-current="page">Official Rules</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav></header>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Home</a><a href="rules.html" aria-current="page">Official Rules</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav><nav class="languages" aria-label="Language"><a href="rules.html" lang="en" hreflang="en" aria-current="page">English</a><a href="es/rules.html" lang="es" hreflang="es">Español</a><a href="fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="pt/rules.html" lang="pt" hreflang="pt">Português</a></nav></header>
 <main>
 <h1>PrizeLoop Rules</h1>
 <p class="updated">Official Sweepstakes Rules. Last updated: November 2026</p>
