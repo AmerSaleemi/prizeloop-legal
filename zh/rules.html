@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrizeLoop 官方规则</title>
+<meta name="description" content="PrizeLoop 抽奖活动的官方规则。">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">首页</a><a href="rules.html" aria-current="page">官方规则</a><a href="terms.html">条款</a><a href="privacy.html">隐私</a></nav><details class="languages"><summary>简体中文</summary><nav aria-label="Language"><a href="../rules.html" lang="en" hreflang="en">English</a><a href="../es/rules.html" lang="es" hreflang="es">Español</a><a href="../fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="../pt/rules.html" lang="pt" hreflang="pt">Português</a><a href="../de/rules.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/rules.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/rules.html" lang="ko" hreflang="ko">한국어</a><a href="rules.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="../sv/rules.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/rules.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/rules.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/rules.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/rules.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/rules.html" lang="ru" hreflang="ru">Русский</a><a href="../it/rules.html" lang="it" hreflang="it">Italiano</a><a href="../nl/rules.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/rules.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/rules.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/rules.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/rules.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/rules.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/rules.html" lang="th" hreflang="th">ไทย</a><a href="../ro/rules.html" lang="ro" hreflang="ro">Română</a><a href="../el/rules.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/rules.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/rules.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/rules.html" lang="he" hreflang="he">עברית</a><a href="../bg/rules.html" lang="bg" hreflang="bg">Български</a><a href="../sr/rules.html" lang="sr" hreflang="sr">Српски</a><a href="../da/rules.html" lang="da" hreflang="da">Dansk</a><a href="../fi/rules.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/rules.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/rules.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/rules.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/rules.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/rules.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/rules.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/rules.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/rules.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/rules.html" lang="et" hreflang="et">Eesti</a><a href="../si/rules.html" lang="si" hreflang="si">සිංහල</a><a href="../is/rules.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+<h1>PrizeLoop 规则</h1>
+<p class="updated">抽奖活动官方规则。最后更新：2026年11月</p>
+<p class="updated">本文件为英文原版的简体中文译本。如中文译本与英文原版之间存在任何不一致，概以英文原版为准。</p>
+<h2>1. 主办方</h2>
+<p>PrizeLoop 抽奖活动（“本抽奖活动”）由 PrizeLoop 的运营者 Amer Saleemi（“主办方”）主办并管理。</p>
+<h3>Apple 不是赞助方：</h3>
+<p>Apple Inc. 不是本抽奖活动的赞助方，也未以任何方式参与本抽奖活动。Apple 不对本抽奖活动、其奖金或其管理承担责任。有关本抽奖活动的任何问题、意见或投诉，均应向主办方提出，而非向 Apple 提出。</p>
+<h3>联系方式：</h3>
+<ul><li>主办方：Amer Saleemi，PrizeLoop 的运营者</li><li>电子邮件：timeofnothing@gmail.com</li></ul>
+<h2>2. 参与资格</h2>
+<p>本抽奖活动面向参与时年满18岁的美国合法居民开放。PrizeLoop 的雇员、高级职员和董事，以及他们的直系亲属和同住家庭成员，均无参与资格。</p>
+<h3>排除的州：</h3>
+<p>以下各州不在开放范围内：Florida、New York、Rhode Island、Montana、Connecticut、California 和 New Jersey。</p>
+<p>所有参与者均须提供有效的出生日期，并遵守州和联邦的居住要求。参与者所在地的资格通过基于 IP 地址的国家和州核查进行验证。</p>
+<h2>3. 无需购买</h2>
+<p>参与或中奖均无需购买任何商品，也无需支付任何费用。符合资格的参与者在选择加入一场开放中的滚动抽奖时，即可获得1次免费抽奖机会。完整观看激励广告为可选项，可增加额外抽奖机会；获得免费抽奖机会从不以观看广告为条件。</p>
+<h2>4. 参与方式</h2>
+<h3>免费抽奖机会：</h3>
+<p>每位选择加入开放中的滚动抽奖的合格参与者可获得1次免费抽奖机会。参与时，参与者须：</p>
+<ul><li>提供其出生日期</li><li>接受本官方规则</li><li>通过基于 IP 地址的所在地验证</li><li>选择加入当前的滚动抽奖</li></ul>
+<h3>额外抽奖机会：</h3>
+<p>参与者在每个滚动抽奖时段内完整观看一则激励广告，可获得25次额外抽奖机会。每个滚动抽奖时段最多计入1则完整观看的广告。每位玩家在每场滚动抽奖中最多拥有26次抽奖机会（1次免费 + 观看1则广告所得的25次额外机会）。</p>
+<h2>5. 开奖机制</h2>
+<h3>滚动抽奖：</h3>
+<p>本抽奖活动按连续的滚动抽奖时间表进行。每场滚动抽奖持续30秒。中奖者从该抽奖时段内的抽奖机会中随机逐一抽出。每次抽取时，所有剩余的抽奖机会被抽中的概率均相等，因此参与者持有的抽奖机会越多，其中奖概率就越大。某一参与者被抽中后，其其余抽奖机会不再参与该场抽奖，因此每位参与者在一场抽奖中最多只能赢得一份奖金。</p>
+<h3>中奖者的产生：</h3>
+<p>在每个30秒滚动抽奖时段结束时，由主办方的随机抽选算法自动选出中奖者。中奖概率取决于所收到的合格抽奖机会数量。</p>
+<h3>最低奖金：</h3>
+<p>如果某场抽奖中至少计入了一则经广告服务商验证的完整观看的激励广告，且该场抽奖结束时奖池不足一美分（$0.01），主办方将以自有资金补足差额，使该场抽奖的奖池达到一美分。届时将抽出一名中奖者并获得该一美分，该场抽奖不会有任何金额结转至下一场。主办方可随时更改或终止最低奖金；更改不影响已经结束的抽奖。</p>
+<h3>无人中奖的抽奖：</h3>
+<p>奖金以整美分支付。没有合格抽奖机会的抽奖不产生中奖者。不适用最低奖金、且抽奖结束时奖池不足一美分的抽奖，同样不产生中奖者。在上述两种情况下，该场抽奖所计入的广告收入将结转至下一场抽奖的奖池。</p>
+<h2>6. 奖金结构与分配</h2>
+<h3>奖池：</h3>
+<p>PrizeLoop 按主办方设定的固定估算价值计算每一则完整观看的激励广告。该估算值的设定较为保守，可能低于广告主实际支付的金额。计入价值的90%划入奖池，10%由主办方保留，用于运营和管理费用。估算价值的变更仅适用于变更后开始的抽奖。除此之外，奖池中唯一的其他资金是主办方依第5条“最低奖金”自行出资的部分。</p>
+<h3>奖金分配：</h3>
+<ul><li>奖池的50%分配给大奖中奖者（每场抽奖1名）</li><li>奖池的50%由小奖中奖者平均分配（每场抽奖约为合格参与者的10%，向下取整；在可能的情况下至少1名）</li></ul>
+<p>除最低奖金外，奖金的实际美元金额取决于所产生的广告收入，每场抽奖各不相同。如运营或法律情况需要，主办方保留调整奖金分配比例的权利。</p>
+<h2>7. 资格丧失与重新抽奖</h2>
+<p>中奖者选出后，PrizeLoop 不会重新抽奖。如中奖者被认定不符合资格，或未在领奖期限内提交领奖申请，则该奖金作废，且不会另选替补中奖者。</p>
+<h2>8. 中奖通知与领奖期限</h2>
+<p>中奖者将在 PrizeLoop 应用内收到通知。中奖者须在收到通知后7个日历日内提交首次领奖申请。领奖申请提交后，在人工审核完成前保持有效。未在收到通知后7个日历日内领取的奖金将作废。</p>
+<h2>9. 身份验证</h2>
+<p>中奖者在获得付款前，可能被要求完成人工身份及资格审核。该流程可能包括：</p>
+<ul><li>提供完整的法定姓名</li><li>由 PrizeLoop 的人工验证团队进行审核</li><li>确认其持续符合参与资格</li></ul>
+<p>PrizeLoop 不会在本应用内或通过电子邮件收集政府签发证件的图像。如需进行安全的身份核验，PrizeLoop 将在应用之外使用一家公开披露的托管验证服务商。身份验证旨在防止欺诈并确保遵守适用法律。未完成所要求的验证可能导致奖金作废。</p>
+<h2>10. 奖金支付</h2>
+<p>经批准的中奖金额按玩家合并计算。当玩家经批准的合并余额达到应用内显示的付款门槛（目前为 $5.00）时，PrizeLoop 将通过 PayPal 向领奖过程中提供的电子邮件地址付款。付款以人工方式发放；PrizeLoop 力求及时支付经批准的中奖金额，但不保证具体的付款时间。主办方不对与领取或支付奖金相关的税款、预扣款或费用承担责任。</p>
+<h3>税务责任：</h3>
+<p>中奖者须自行承担奖金所涉及的全部联邦、州和地方税款。税务申报将依照适用法律进行。对于价值超过 $600 的奖金，中奖者可能被要求提供税务识别信息（W-9 表格）。</p>
+<h2>11. 一般条件</h2>
+<p>参与本抽奖活动，即表示参与者同意：</p>
+<ul><li>遵守所有适用的联邦、州和地方法律</li><li>遵守本官方规则</li><li>不使用机器人、脚本或自动化手段获取不公平优势</li><li>不以多个玩家身份参与以提高中奖概率</li><li>不通过 VPN 或其他方式规避地域限制</li></ul>
+<p>违反上述条件者，可能被取消资格、没收奖金，并视情况承担法律责任。</p>
+<h2>12. 免责声明与责任限制</h2>
+<p>PrizeLoop 服务及本抽奖活动均按“现状”提供，不附带任何明示或默示的保证。主办方不保证服务或本抽奖活动不会中断、没有错误或安全无虞。</p>
+<p>在法律允许的最大范围内，无论在任何情况下，主办方均不对任何间接、附带、特殊、后果性或惩罚性损害承担责任，包括利润损失，即使主办方已被告知发生此类损害的可能性。</p>
+<p>主办方在本规则项下的全部责任，不超过任何单场滚动抽奖中所颁发奖金的总价值。</p>
+<h2>13. 争议解决</h2>
+<p>因本抽奖活动产生的任何争议，均应依照美国仲裁协会（American Arbitration Association）的规则，通过具有约束力的仲裁解决。仲裁地点为得克萨斯州奥斯汀市（Austin, Texas）。除法律另有规定外，各方自行承担其律师费和其他费用。</p>
+<h2>14. 适用法律</h2>
+<p>本官方规则受得克萨斯州（Texas）法律管辖并依其解释，不考虑其法律冲突原则。</p>
+<h2>15. 隐私</h2>
+<p>您的个人信息将依照 PrizeLoop 的《隐私政策》收集和使用。有关我们数据处理方式的更多信息，请查阅 《隐私政策》 。</p>
+<h2>16. 修改权</h2>
+<p>主办方保留随时以任何理由修改本官方规则的权利。重大变更将在 PrizeLoop 应用内及我们的网站上公布。变更后继续参与，即视为接受修改后的规则。</p>
+</main>
+<footer><p>无需购买。须年满18岁，且身处美国符合条件的地区。凡法律禁止之处，本抽奖活动无效。Apple 不是本抽奖活动的赞助方，也未参与其中。</p><p>PrizeLoop 由 Amer Saleemi 运营。 <a href="rules.html">官方规则</a> · <a href="terms.html">服务条款</a> · <a href="privacy.html">隐私政策</a></p></footer>
+</body>
+</html>

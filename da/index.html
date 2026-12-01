@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrizeLoop – gratis lodtrækninger, betalt af reklamer</title>
+<meta name="description" content="PrizeLoop er en gratis lodtrækningsapp til iPhone med en lodtrækning hvert 30. sekund. Intet køb nødvendigt. 18+, kun på godkendte steder i USA.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html" aria-current="page">Forside</a><a href="rules.html">Officielle regler</a><a href="terms.html">Vilkår</a><a href="privacy.html">Privatliv</a></nav><details class="languages"><summary>Dansk</summary><nav aria-label="Language"><a href="../index.html" lang="en" hreflang="en">English</a><a href="../es/index.html" lang="es" hreflang="es">Español</a><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../pt/index.html" lang="pt" hreflang="pt">Português</a><a href="../de/index.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/index.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/index.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/index.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/index.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a><a href="../it/index.html" lang="it" hreflang="it">Italiano</a><a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/index.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/index.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/index.html" lang="th" hreflang="th">ไทย</a><a href="../ro/index.html" lang="ro" hreflang="ro">Română</a><a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/index.html" lang="he" hreflang="he">עברית</a><a href="../bg/index.html" lang="bg" hreflang="bg">Български</a><a href="../sr/index.html" lang="sr" hreflang="sr">Српски</a><a href="index.html" lang="da" hreflang="da" aria-current="page">Dansk</a><a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/index.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/index.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/index.html" lang="et" hreflang="et">Eesti</a><a href="../si/index.html" lang="si" hreflang="si">සිංහල</a><a href="../is/index.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+
+<h1>PrizeLoop</h1>
+<p class="lede">En gratis lodtrækningsapp til iPhone. En ny lodtrækning hvert 30. sekund, betalt af reklamer.</p>
+
+<div class="card">
+<h2>Sådan fungerer det</h2>
+<ol class="steps">
+<li><strong>Deltag i en lodtrækning.</strong> Tryk på Spil. Dit lod er gratis.</li>
+<li><strong>Se en reklame, hvis du vil.</strong> Én reklame giver 25 bonuslodder i den runde, oven i dit gratis lod. Det er frivilligt.</li>
+<li><strong>Vinder du, indløser du præmien i appen.</strong> Vi gennemgår hver anmodning manuelt, før der bliver udbetalt noget.</li>
+</ol>
+</div>
+
+<h2>Hvad du kan forvente</h2>
+<ul>
+<li><strong>Præmierne kommer fra reklamerne.</strong> Hver præmiepulje bliver betalt af de reklamer, der vises i appen. Derfor er puljerne små, når få spiller, og de vokser, efterhånden som flere kommer med. Hvis der er set en reklame i en runde, og puljen stadig er under én cent, når runden slutter, lægger vi selv resten til, så den runde udbetaler én cent.</li>
+<li><strong>Udbetaling fra $5.00.</strong> Dine gevinster lægges sammen i appen. Når dine godkendte gevinster er oppe på $5.00, bliver de sendt med PayPal til den e-mailadresse, du opgiver, når du indløser.</li>
+<li><strong>Indløs inden for 7 dage.</strong> En præmie, der ikke er indløst i appen inden for 7 dage efter, at du har vundet den, bortfalder.</li>
+<li><strong>Det koster aldrig noget.</strong> Der er aldrig noget, du skal købe.</li>
+</ul>
+
+<h2>Hvem kan deltage</h2>
+<p>Du skal være mindst 18 år og have lovlig bopæl i USA. PrizeLoop kan ikke bruges i California, Connecticut, Florida, Montana, New Jersey, New York og Rhode Island. Din placering bliver tjekket, når du spiller.</p>
+
+<h2>Reglerne</h2>
+<p>De fuldstændige <a href="rules.html">officielle regler</a>, <a href="terms.html">servicevilkårene</a> og <a href="privacy.html">privatlivspolitikken</a> er de samme, som du finder i appen.</p>
+
+<h2>Kontakt</h2>
+<p>PrizeLoop drives af Amer Saleemi. Spørgsmål om lodtrækningen, en anmodning eller dine data: <a href="mailto:timeofnothing@gmail.com">timeofnothing@gmail.com</a>.</p>
+
+</main>
+<footer><p>Intet køb nødvendigt. Du skal være mindst 18 år og befinde dig på et godkendt sted i USA. Ugyldig, hvor det er forbudt ved lov. Apple er hverken sponsor for eller involveret i denne lodtrækning.</p><p>PrizeLoop drives af Amer Saleemi. <a href="rules.html">Officielle regler</a> · <a href="terms.html">Servicevilkår</a> · <a href="privacy.html">Privatlivspolitik</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leikreglur PrizeLoop</title>
+<meta name="description" content="Opinberar leikreglur verðlaunaleiksins í PrizeLoop.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Forsíða</a><a href="rules.html" aria-current="page">Leikreglur</a><a href="terms.html">Skilmálar</a><a href="privacy.html">Persónuvernd</a></nav><details class="languages"><summary>Íslenska</summary><nav aria-label="Language"><a href="../rules.html" lang="en" hreflang="en">English</a><a href="../es/rules.html" lang="es" hreflang="es">Español</a><a href="../fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="../pt/rules.html" lang="pt" hreflang="pt">Português</a><a href="../de/rules.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/rules.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/rules.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/rules.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../sv/rules.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/rules.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/rules.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/rules.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/rules.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/rules.html" lang="ru" hreflang="ru">Русский</a><a href="../it/rules.html" lang="it" hreflang="it">Italiano</a><a href="../nl/rules.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/rules.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/rules.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/rules.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/rules.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/rules.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/rules.html" lang="th" hreflang="th">ไทย</a><a href="../ro/rules.html" lang="ro" hreflang="ro">Română</a><a href="../el/rules.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/rules.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/rules.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/rules.html" lang="he" hreflang="he">עברית</a><a href="../bg/rules.html" lang="bg" hreflang="bg">Български</a><a href="../sr/rules.html" lang="sr" hreflang="sr">Српски</a><a href="../da/rules.html" lang="da" hreflang="da">Dansk</a><a href="../fi/rules.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/rules.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/rules.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/rules.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/rules.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/rules.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/rules.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/rules.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/rules.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/rules.html" lang="et" hreflang="et">Eesti</a><a href="../si/rules.html" lang="si" hreflang="si">සිංහල</a><a href="rules.html" lang="is" hreflang="is" aria-current="page">Íslenska</a></nav></details></header>
+<main>
+<h1>Leikreglur PrizeLoop</h1>
+<p class="updated">Opinberar leikreglur verðlaunaleiksins. Síðast uppfært: nóvember 2026</p>
+<p class="updated">Þetta er íslensk þýðing á upprunalega skjalinu á ensku. Ef útgáfunum ber ekki saman gildir enska útgáfan.</p>
+<h2>1. Skipuleggjandi</h2>
+<p>Verðlaunaleikurinn PrizeLoop („Leikurinn“) er skipulagður og rekinn af Amer Saleemi, rekstraraðila PrizeLoop („Skipuleggjandinn“).</p>
+<h3>Fyrirtækið Apple er ekki bakhjarl:</h3>
+<p>Fyrirtækið Apple Inc. er hvorki bakhjarl Leiksins né tengist honum á nokkurn hátt. Fyrirtækið Apple ber ekki ábyrgð á Leiknum, verðlaunum hans eða framkvæmd hans. Öllum spurningum, athugasemdum og kvörtunum vegna Leiksins skal beint til Skipuleggjandans, ekki til fyrirtækisins Apple.</p>
+<h3>Upplýsingar um tengilið:</h3>
+<ul><li>Skipuleggjandi: Amer Saleemi, rekstraraðili PrizeLoop</li><li>Netfang: timeofnothing@gmail.com</li></ul>
+<h2>2. Þátttökuréttur</h2>
+<p>Leikurinn er opinn einstaklingum með löglega búsetu í Bandaríkjunum sem eru 18 ára eða eldri þegar þátttaka á sér stað. Starfsmenn, stjórnendur og stjórnarmenn PrizeLoop eiga ekki þátttökurétt, né heldur nánustu fjölskyldumeðlimir þeirra og heimilismenn.</p>
+<h3>Undanskilin fylki:</h3>
+<p>Eftirfarandi fylki eru undanskilin: Florida, New York, Rhode Island, Montana, Connecticut, California og New Jersey.</p>
+<p>Allir þátttakendur verða að gefa upp gildan fæðingardag og uppfylla kröfur fylkja og alríkis um búsetu. Landfræðilegur þátttökuréttur er staðfestur með athugun á landi og fylki út frá IP-tölu.</p>
+<h2>3. Engin kaup nauðsynleg</h2>
+<p>EKKI ÞARF AÐ KAUPA NEITT EÐA GREIÐA NOKKUÐ TIL AÐ TAKA ÞÁTT EÐA VINNA. Þátttakandi sem á þátttökurétt fær einn ókeypis miða þegar hann velur að taka þátt í opnum samfelldum útdrætti. Að horfa til enda á auglýsingu með umbun er valfrjálst og getur bætt við aukamiðum; það er aldrei skilyrði fyrir því að fá ókeypis miðann.</p>
+<h2>4. Hvernig á að taka þátt</h2>
+<h3>Ókeypis þátttaka:</h3>
+<p>Hver þátttakandi með þátttökurétt sem skráir sig í opinn samfelldan útdrátt fær 1 ókeypis miða. Til að taka þátt verða þátttakendur að:</p>
+<ul><li>Gefa upp fæðingardag sinn</li><li>Samþykkja þessar Leikreglur</li><li>Standast landfræðilega staðfestingu út frá IP-tölu</li><li>Skrá sig í yfirstandandi samfelldan útdrátt</li></ul>
+<h3>Aukamiðar:</h3>
+<p>Þátttakendur geta fengið 25 aukamiða í hverju tímabili samfellds útdráttar með því að horfa til enda á auglýsingu með umbun. Að hámarki 1 auglýsing sem horft er á til enda í hverju tímabili samfellds útdráttar. Hámarksfjöldi miða í samfelldum útdrætti á hvern leikmann: 26 (1 ókeypis + 25 aukamiðar fyrir auglýsingu).</p>
+<h2>5. Framkvæmd útdráttar</h2>
+<h3>Samfelldir útdrættir:</h3>
+<p>Leikurinn fer fram samkvæmt áætlun samfelldra útdrátta. Hver samfelldur útdráttur stendur í 30 sekúndur. Vinningshafar eru dregnir einn í einu, af handahófi, úr miðunum í tímabili þess útdráttar. Við hvern drátt eiga allir miðar sem eftir eru jafna möguleika á að vera valdir, svo því fleiri miða sem þátttakandi á, þeim mun meiri eru vinningslíkur hans. Þegar þátttakandi hefur verið valinn taka aðrir miðar hans ekki frekari þátt í þeim útdrætti, svo þátttakandi getur ekki unnið meira en ein verðlaun í hverjum útdrætti.</p>
+<h3>Val vinningshafa:</h3>
+<p>Vinningshafar eru valdir sjálfvirkt með slembivalsreikniriti Skipuleggjandans við lok hvers 30 sekúndna tímabils samfellds útdráttar. Vinningslíkur ráðast af fjölda gildra miða sem berast.</p>
+<h3>Lágmarksverðlaun:</h3>
+<p>Ef að minnsta kosti ein auglýsing með umbun, sem horft var á til enda og auglýsingaveitan staðfesti, var talin með í útdrætti og verðlaunapottur þess útdráttar er lægri en eitt sent ($0.01) þegar útdrættinum lýkur, bætir Skipuleggjandinn mismuninum við af eigin fé svo að verðlaunapottur þess útdráttar nemi einu senti. Vinningshafi er valinn og fær það sent, og ekkert flyst úr þeim útdrætti yfir í þann næsta. Skipuleggjandinn getur breytt lágmarksverðlaununum eða hætt með þau hvenær sem er; breyting hefur ekki áhrif á útdrátt sem þegar er lokið.</p>
+<h3>Útdrættir án vinningshafa:</h3>
+<p>Verðlaun eru greidd í heilum sentum. Útdráttur án gildra miða hefur engan vinningshafa. Útdráttur sem lágmarksverðlaunin eiga ekki við og þar sem verðlaunapotturinn er lægri en eitt sent þegar útdrættinum lýkur hefur heldur engan vinningshafa. Í báðum tilvikum flytjast auglýsingatekjurnar sem taldar voru fyrir útdráttinn yfir í verðlaunapott næsta útdráttar.</p>
+<h2>6. Uppbygging og skipting verðlauna</h2>
+<h3>Verðlaunapottur:</h3>
+<p>PrizeLoop telur hverja auglýsingu með umbun, sem horft er á til enda, á föstu áætluðu verðmæti sem Skipuleggjandinn ákveður. Áætlunin er varfærin og getur verið lægri en sú upphæð sem auglýsandi greiðir. 90% af talda verðmætinu renna í verðlaunapottinn og 10% heldur Skipuleggjandinn eftir til að mæta rekstrar- og umsýslukostnaði. Breyting á áætluðu verðmæti gildir aðeins um útdrætti sem hefjast eftir breytinguna. Ekkert annað fé rennur í verðlaunapott en eigið fé Skipuleggjandans, samkvæmt ákvæðinu um lágmarksverðlaun í 5. kafla.</p>
+<h3>Skipting verðlauna:</h3>
+<ul><li>50% verðlaunapottsins renna til vinningshafa aðalverðlauna (1 vinningshafi í hverjum útdrætti)</li><li>50% verðlaunapottsins skiptast jafnt á milli vinningshafa minni verðlauna (um það bil 10% þátttakenda með þátttökurétt í hverjum útdrætti, námundað niður, að lágmarki 1 þegar því verður við komið)</li></ul>
+<p>Að lágmarksverðlaununum frátöldum ráðast raunverulegar dollaraupphæðir verðlauna af þeim auglýsingatekjum sem aflast og eru breytilegar frá einum útdrætti til annars. Skipuleggjandinn áskilur sér rétt til að breyta hlutföllum við skiptingu verðlauna ef rekstrarlegar eða lagalegar aðstæður krefjast þess.</p>
+<h2>7. Skortur á þátttökurétti og endurdráttur</h2>
+<p>PrizeLoop dregur ekki aftur eftir að vinningshafi hefur verið valinn. Ef í ljós kemur að vinningshafi á ekki þátttökurétt, eða ef hann sendir ekki beiðni innan frests til að sækja verðlaun, falla verðlaunin niður og enginn annar vinningshafi er valinn í hans stað.</p>
+<h2>8. Tilkynning til vinningshafa og frestur til að sækja verðlaun</h2>
+<p>Vinningshöfum er tilkynnt í PrizeLoop-appinu. Vinningshafar verða að senda fyrstu beiðni sína innan 7 almanaksdaga frá tilkynningu. Þegar beiðni hefur verið send helst hún opin á meðan handvirk yfirferð stendur yfir. Verðlaun sem ekki eru sótt innan 7 almanaksdaga frá tilkynningu falla niður.</p>
+<h2>9. Staðfesting á auðkenni</h2>
+<p>Vinningshafar kunna að vera beðnir um að gangast undir handvirka yfirferð á auðkenni og þátttökurétti áður en greitt er. Þetta ferli getur falið í sér:</p>
+<ul><li>Að gefa upp fullt löglegt nafn</li><li>Yfirferð af hálfu teymis PrizeLoop sem annast handvirka staðfestingu</li><li>Staðfestingu á að þátttökuréttur sé enn fyrir hendi</li></ul>
+<p>PrizeLoop safnar ekki myndum af opinberum skilríkjum í þessu appi eða með tölvupósti. Ef krafist er öruggrar auðkenningar mun PrizeLoop nota tilgreindan, hýstan staðfestingaraðila utan appsins. Staðfesting á auðkenni fer fram til að koma í veg fyrir svik og tryggja að farið sé að gildandi lögum. Ef umbeðinni staðfestingu er ekki lokið getur það leitt til þess að verðlaunin falli niður.</p>
+<h2>10. Útgreiðsla verðlauna</h2>
+<p>Samþykktir vinningar eru lagðir saman fyrir hvern leikmann. Þegar samanlögð samþykkt staða leikmanns nær útgreiðslumarkinu sem sýnt er í appinu (nú $5.00) sendir PrizeLoop greiðslu með PayPal á netfangið sem gefið var upp þegar sótt var um verðlaunin. Greiðslur eru sendar handvirkt; PrizeLoop leitast við að greiða samþykkta vinninga fljótt en ábyrgist ekki tiltekinn greiðslutíma. Skipuleggjandinn ber ekki ábyrgð á sköttum, staðgreiðslu eða gjöldum sem tengjast móttöku eða útgreiðslu verðlauna.</p>
+<h3>Ábyrgð á sköttum:</h3>
+<p>Vinningshafar bera ábyrgð á öllum sköttum alríkis, fylkja og sveitarfélaga af verðlaunum. Skattskil fara fram í samræmi við gildandi lög. Vinningshafar kunna að þurfa að leggja fram upplýsingar um skattauðkenni (eyðublað W-9) vegna verðlauna sem eru meira en $600 að verðmæti.</p>
+<h2>11. Almenn skilyrði</h2>
+<p>Með þátttöku í Leiknum samþykkja þátttakendur að:</p>
+<ul><li>Fara að öllum gildandi lögum alríkis, fylkja og sveitarfélaga</li><li>Fylgja þessum Leikreglum</li><li>Nota ekki vélmenni, forskriftir eða sjálfvirkni til að ná ósanngjörnu forskoti</li><li>Taka ekki þátt sem fleiri en einn leikmaður til að auka vinningslíkur sínar</li><li>Reyna ekki að komast fram hjá landfræðilegum takmörkunum með VPN eða á annan hátt</li></ul>
+<p>Brot gegn þessum skilyrðum getur leitt til útilokunar, þess að verðlaun falli niður og málshöfðunar eftir því sem við á.</p>
+<h2>12. Fyrirvari og takmörkun ábyrgðar</h2>
+<p>ÞJÓNUSTA PRIZELOOP OG LEIKURINN ERU VEITT „EINS OG ÞAU ERU“ ÁN NOKKURRAR ÁBYRGÐAR, HVORKI BEINNAR NÉ ÓBEINNAR. SKIPULEGGJANDINN ÁBYRGIST EKKI AÐ ÞJÓNUSTAN EÐA LEIKURINN VERÐI ÓSLITIN, VILLULAUS EÐA ÖRUGG.</p>
+<p>AÐ ÞVÍ MARKI SEM LÖG FRAMAST LEYFA SKAL SKIPULEGGJANDINN UNDIR ENGUM KRINGUMSTÆÐUM BERA ÁBYRGÐ Á ÓBEINU TJÓNI, TILFALLANDI TJÓNI, SÉRSTÖKU TJÓNI, AFLEIDDU TJÓNI EÐA REFSIBÓTUM, ÞAR MEÐ TÖLDUM TÖPUÐUM HAGNAÐI, JAFNVEL ÞÓTT HONUM HAFI VERIÐ BENT Á MÖGULEIKANN Á SLÍKU TJÓNI.</p>
+<p>HEILDARÁBYRGÐ SKIPULEGGJANDANS SAMKVÆMT ÞESSUM REGLUM SKAL ALDREI NEMA HÆRRI FJÁRHÆÐ EN HEILDARVERÐMÆTI VERÐLAUNA SEM VEITT ERU Í EINUM SAMFELLDUM ÚTDRÆTTI.</p>
+<h2>13. Úrlausn ágreinings</h2>
+<p>Allur ágreiningur sem rís vegna Leiksins skal leystur með bindandi gerðardómi í samræmi við reglur American Arbitration Association. Gerðardómsmeðferð skal fara fram í Austin í Texas. Hvor aðili ber sinn eigin lögmannskostnað og annan kostnað, nema lög kveði á um annað.</p>
+<h2>14. Gildandi lög</h2>
+<p>Um þessar Leikreglur gilda lög Texasfylkis og skulu þær túlkaðar í samræmi við þau, án tillits til lagaskilareglna þess.</p>
+<h2>15. Persónuvernd</h2>
+<p>Persónuupplýsingum þínum er safnað og þær notaðar í samræmi við persónuverndarstefnu PrizeLoop. Kynntu þér persónuverndarstefnuna til að fá frekari upplýsingar um meðferð okkar á gögnum.</p>
+<h2>16. Réttur til breytinga</h2>
+<p>Skipuleggjandinn áskilur sér rétt til að breyta þessum Leikreglum hvenær sem er og af hvaða ástæðu sem er. Verulegar breytingar verða birtar í PrizeLoop-appinu og á vefsíðu okkar. Áframhaldandi þátttaka eftir breytingar telst samþykki á breyttu reglunum.</p>
+</main>
+<footer><p>Engin kaup nauðsynleg. Þú verður að vera 18 ára eða eldri og á gjaldgengum stað í Bandaríkjunum. Verðlaunaleikurinn er ógildur þar sem lög banna hann. Apple er ekki bakhjarl þessa verðlaunaleiks og tengist honum ekki á neinn hátt.</p><p>Amer Saleemi rekur PrizeLoop. <a href="rules.html">Leikreglur</a> · <a href="terms.html">Notkunarskilmálar</a> · <a href="privacy.html">Persónuverndarstefna</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uradna pravila igre PrizeLoop</title>
+<meta name="description" content="Uradna pravila nagradne igre PrizeLoop.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Domov</a><a href="rules.html" aria-current="page">Uradna pravila</a><a href="terms.html">Pogoji</a><a href="privacy.html">Zasebnost</a></nav><details class="languages"><summary>Slovenščina</summary><nav aria-label="Language"><a href="../rules.html" lang="en" hreflang="en">English</a><a href="../es/rules.html" lang="es" hreflang="es">Español</a><a href="../fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="../pt/rules.html" lang="pt" hreflang="pt">Português</a><a href="../de/rules.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/rules.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/rules.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/rules.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../sv/rules.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/rules.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/rules.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/rules.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/rules.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/rules.html" lang="ru" hreflang="ru">Русский</a><a href="../it/rules.html" lang="it" hreflang="it">Italiano</a><a href="../nl/rules.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/rules.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/rules.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/rules.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/rules.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/rules.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/rules.html" lang="th" hreflang="th">ไทย</a><a href="../ro/rules.html" lang="ro" hreflang="ro">Română</a><a href="../el/rules.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/rules.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/rules.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/rules.html" lang="he" hreflang="he">עברית</a><a href="../bg/rules.html" lang="bg" hreflang="bg">Български</a><a href="../sr/rules.html" lang="sr" hreflang="sr">Српски</a><a href="../da/rules.html" lang="da" hreflang="da">Dansk</a><a href="../fi/rules.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/rules.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/rules.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/rules.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/rules.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/rules.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/rules.html" lang="sq" hreflang="sq">Shqip</a><a href="rules.html" lang="sl" hreflang="sl" aria-current="page">Slovenščina</a><a href="../lv/rules.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/rules.html" lang="et" hreflang="et">Eesti</a><a href="../si/rules.html" lang="si" hreflang="si">සිංහල</a><a href="../is/rules.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+<h1>Pravila igre PrizeLoop</h1>
+<p class="updated">Uradna pravila nagradne igre. Zadnja posodobitev: november 2026</p>
+<p class="updated">To je prevod izvirnega dokumenta v angleščini. Če se različici razlikujeta, velja angleška različica.</p>
+<h2>1. Organizator</h2>
+<p>Nagradno igro PrizeLoop („Nagradna igra“) organizira in vodi Amer Saleemi, upravljavec aplikacije PrizeLoop („Organizator“).</p>
+<h3>Apple ni sponzor:</h3>
+<p>Družba Apple Inc. ni sponzor te Nagradne igre in z njo na noben način ni povezana. Družba Apple ne odgovarja za Nagradno igro, njene nagrade ali njeno izvedbo. Vsa vprašanja, pripombe in pritožbe v zvezi z Nagradno igro je treba nasloviti na Organizatorja, ne na družbo Apple.</p>
+<h3>Kontaktni podatki:</h3>
+<ul><li>Organizator: Amer Saleemi, upravljavec aplikacije PrizeLoop</li><li>E-pošta: timeofnothing@gmail.com</li></ul>
+<h2>2. Kdo lahko sodeluje</h2>
+<p>V Nagradni igri lahko sodelujejo osebe s stalnim prebivališčem v Združenih državah Amerike, ki so ob sodelovanju dopolnile 18 let. Zaposleni, vodilni delavci in člani uprave PrizeLoop ter njihovi ožji družinski člani in člani njihovih gospodinjstev ne morejo sodelovati.</p>
+<h3>Izključene zvezne države:</h3>
+<p>Izključene so naslednje zvezne države: Florida, New York, Rhode Island, Montana, Connecticut, California in New Jersey.</p>
+<p>Vsak udeleženec mora navesti veljaven datum rojstva ter izpolnjevati zahteve glede prebivališča po predpisih zvezne države in zveznih predpisih. Geografska upravičenost se preverja s preverjanjem države in zvezne države na podlagi naslova IP.</p>
+<h2>3. Nakup ni potreben</h2>
+<p>ZA SODELOVANJE ALI ZMAGO NI POTREBEN NOBEN NAKUP ALI PLAČILO. Upravičeni udeleženec prejme eno brezplačno srečko, ko se odloči pridružiti odprtemu cikličnemu žrebanju. Ogled oglasa z nagrado do konca ni obvezen in lahko prinese dodatne srečke; nikoli ni pogoj za prejem brezplačne srečke.</p>
+<h2>4. Kako sodelovati</h2>
+<h3>Brezplačna srečka:</h3>
+<p>Vsak upravičeni udeleženec, ki se odloči pridružiti odprtemu cikličnemu žrebanju, prejme 1 brezplačno srečko. Za sodelovanje mora udeleženec:</p>
+<ul><li>Navesti svoj datum rojstva</li><li>Sprejeti ta Uradna pravila</li><li>Opraviti geografsko preverjanje na podlagi naslova IP</li><li>Pridružiti se trenutnemu cikličnemu žrebanju</li></ul>
+<h3>Dodatne srečke:</h3>
+<p>Udeleženci lahko v vsakem obdobju cikličnega žrebanja pridobijo 25 dodatnih srečk, če si do konca ogledajo oglas z nagrado. Največ 1 do konca ogledan oglas na obdobje cikličnega žrebanja. Največje število srečk enega igralca v cikličnem žrebanju: 26 (1 brezplačna + 25 dodatnih iz oglasa).</p>
+<h2>5. Potek žrebanja</h2>
+<h3>Ciklična žrebanja:</h3>
+<p>Nagradna igra poteka po neprekinjenem razporedu cikličnih žrebanj. Vsako ciklično žrebanje traja 30 sekund. Zmagovalci se izžrebajo eden za drugim, naključno, izmed srečk v tem obdobju žrebanja. Pri vsakem izboru ima vsaka preostala srečka enako možnost, da je izbrana, zato ima udeleženec, ki ima več srečk, večjo možnost za zmago. Ko je udeleženec izbran, njegove preostale srečke v tem žrebanju ne sodelujejo več, zato lahko udeleženec v enem žrebanju osvoji največ eno nagrado.</p>
+<h3>Izbira zmagovalcev:</h3>
+<p>Zmagovalce samodejno izbere Organizatorjev algoritem za naključni izbor ob koncu vsakega 30-sekundnega obdobja cikličnega žrebanja. Možnosti za zmago so odvisne od števila prejetih veljavnih srečk.</p>
+<h3>Najnižja nagrada:</h3>
+<p>Če je bil v žrebanju upoštevan vsaj en do konca ogledan oglas z nagrado, ki ga je potrdil ponudnik oglasov, in je nagradni sklad tega žrebanja ob njegovem koncu manjši od enega centa ($0.01), Organizator iz lastnih sredstev doda razliko, tako da nagradni sklad tega žrebanja znaša en cent. Izbere se zmagovalec, ki prejme ta cent, in iz tega žrebanja se v naslednje ne prenese nič. Organizator lahko najnižjo nagrado kadar koli spremeni ali odpravi; sprememba ne vpliva na žrebanje, ki se je že končalo.</p>
+<h3>Žrebanja brez zmagovalca:</h3>
+<p>Nagrada se izplača v celih centih. Žrebanje brez veljavnih srečk nima zmagovalca. Zmagovalca nima niti žrebanje, za katero najnižja nagrada ne velja in katerega nagradni sklad je ob koncu žrebanja manjši od enega centa. V obeh primerih se prihodek od oglasov, upoštevan v tem žrebanju, prenese v nagradni sklad naslednjega žrebanja.</p>
+<h2>6. Struktura in razdelitev nagrad</h2>
+<h3>Nagradni sklad:</h3>
+<p>PrizeLoop vsak do konca ogledan oglas z nagrado upošteva po fiksni ocenjeni vrednosti, ki jo določi Organizator. Ocena je določena previdno in je lahko nižja od zneska, ki ga plača oglaševalec. 90% upoštevane vrednosti se nameni nagradnemu skladu, 10% pa Organizator obdrži za operativne in administrativne stroške. Sprememba ocenjene vrednosti velja le za žrebanja, ki se začnejo po spremembi. Edini drugi denar v nagradnem skladu so lastna sredstva Organizatorja, v skladu z določbami o najnižji nagradi v točki 5.</p>
+<h3>Razdelitev nagrad:</h3>
+<ul><li>50% nagradnega sklada prejme zmagovalec glavne nagrade (1 zmagovalec na žrebanje)</li><li>50% nagradnega sklada se v enakih delih razdeli med zmagovalce manjših nagrad (približno 10% upravičenih udeležencev na žrebanje, zaokroženo navzdol, najmanj 1, kadar je to mogoče)</li></ul>
+<p>Razen najnižje nagrade so dejanski zneski nagrad v dolarjih odvisni od ustvarjenega prihodka od oglasov in se od žrebanja do žrebanja razlikujejo. Organizator si pridržuje pravico, da spremeni odstotke razdelitve nagrad, če to zahtevajo operativne ali pravne okoliščine.</p>
+<h2>7. Neizpolnjevanje pogojev in ponovna žrebanja</h2>
+<p>PrizeLoop po izbiri zmagovalca ne izvaja ponovnih žrebanj. Če se ugotovi, da zmagovalec ne izpolnjuje pogojev za sodelovanje, ali če v roku za prevzem ne odda zahtevka, nagrada propade in nadomestni zmagovalec se ne izbere.</p>
+<h2>8. Obveščanje zmagovalcev in rok za prevzem</h2>
+<p>Zmagovalci so obveščeni v aplikaciji PrizeLoop. Zmagovalci morajo prvi zahtevek oddati v 7 koledarskih dneh od obvestila. Oddani zahtevek ostane odprt, dokler poteka ročni pregled. Nagrade, ki niso prevzete v 7 koledarskih dneh od obvestila, propadejo.</p>
+<h2>9. Preverjanje identitete</h2>
+<p>Pred izplačilom so lahko zmagovalci pozvani, da opravijo ročni pregled identitete in upravičenosti. Ta postopek lahko vključuje:</p>
+<ul><li>Navedbo polnega uradnega imena in priimka</li><li>Pregled, ki ga opravi ekipa PrizeLoop za ročno preverjanje</li><li>Potrditev, da so pogoji za sodelovanje še vedno izpolnjeni</li></ul>
+<p>PrizeLoop v tej aplikaciji ali po e-pošti ne zbira fotografij osebnih dokumentov. Če bo potrebno varno preverjanje identitete, bo PrizeLoop uporabil razkritega zunanjega ponudnika preverjanja zunaj aplikacije. Preverjanje identitete se izvaja za preprečevanje goljufij in zagotavljanje skladnosti z veljavno zakonodajo. Če zahtevano preverjanje ni opravljeno, lahko nagrada propade.</p>
+<h2>10. Izplačilo nagrad</h2>
+<p>Odobreni dobitki vsakega igralca se seštevajo. Ko skupno odobreno stanje igralca doseže prag za izplačilo, prikazan v aplikaciji (trenutno $5.00), PrizeLoop pošlje izplačilo prek PayPala na e-poštni naslov, naveden v postopku prevzema. Izplačila se pošiljajo ročno; PrizeLoop si prizadeva odobrene dobitke izplačati hitro, vendar ne jamči določenega roka plačila. Organizator ne odgovarja za davke, odtegljaje ali provizije, povezane s prejemom ali izplačilom nagrade.</p>
+<h3>Davčne obveznosti:</h3>
+<p>Zmagovalci so odgovorni za vse zvezne, državne in lokalne davke od nagrad. Davčno poročanje se izvaja v skladu z veljavno zakonodajo. Pri nagradah v vrednosti nad $600 so lahko zmagovalci pozvani, da predložijo davčne identifikacijske podatke (obrazec W-9).</p>
+<h2>11. Splošni pogoji</h2>
+<p>S sodelovanjem v Nagradni igri se udeleženci zavežejo:</p>
+<ul><li>Upoštevati vse veljavne zvezne, državne in lokalne predpise</li><li>Spoštovati ta Uradna pravila</li><li>Ne uporabljati botov, skriptov ali avtomatizacije za pridobitev nepoštene prednosti</li><li>Ne sodelovati kot več kot en igralec, da bi povečali možnosti za zmago</li><li>Ne poskušati obiti geografskih omejitev prek VPN ali na drug način</li></ul>
+<p>Kršitev teh pogojev ima lahko za posledico izključitev, izgubo nagrad in ustrezne pravne ukrepe.</p>
+<h2>12. Izključitev jamstev in omejitev odgovornosti</h2>
+<p>STORITEV IN NAGRADNA IGRA PRIZELOOP STA NA VOLJO „TAKŠNI, KOT STA“, BREZ KAKRŠNIH KOLI JAMSTEV, IZRECNIH ALI IMPLICITNIH. ORGANIZATOR NE JAMČI, DA BOSTA STORITEV ALI NAGRADNA IGRA DELOVALI NEPREKINJENO, BREZ NAPAK ALI VARNO.</p>
+<p>V NAJVEČJEM OBSEGU, KI GA DOPUŠČA ZAKON, ORGANIZATOR V NOBENEM PRIMERU NE ODGOVARJA ZA KAKRŠNO KOLI POSREDNO, NAKLJUČNO, POSEBNO, POSLEDIČNO ALI KAZENSKO ŠKODO, VKLJUČNO Z IZGUBLJENIM DOBIČKOM, TUDI ČE JE BIL OBVEŠČEN O MOŽNOSTI TAKŠNE ŠKODE.</p>
+<p>CELOTNA ODGOVORNOST ORGANIZATORJA PO TEH PRAVILIH NE PRESEGA SKUPNE VREDNOSTI NAGRAD, PODELJENIH V ENEM CIKLIČNEM ŽREBANJU.</p>
+<h2>13. Reševanje sporov</h2>
+<p>Vsi spori, ki izhajajo iz Nagradne igre, se rešujejo z zavezujočo arbitražo v skladu s pravili American Arbitration Association. Arbitraža poteka v Austinu v Teksasu. Vsaka stranka krije svoje stroške odvetnikov in druge stroške, razen če zakon določa drugače.</p>
+<h2>14. Veljavno pravo</h2>
+<p>Za ta Uradna pravila velja pravo zvezne države Teksas in se razlagajo v skladu z njim, ne glede na njegova kolizijska pravila.</p>
+<h2>15. Zasebnost</h2>
+<p>Vaši osebni podatki se zbirajo in uporabljajo v skladu s Pravilnikom o zasebnosti PrizeLoop. Več o tem, kako ravnamo s podatki, preberite v dokumentu Pravilnik o zasebnosti .</p>
+<h2>16. Pravica do sprememb</h2>
+<p>Organizator si pridržuje pravico, da ta Uradna pravila kadar koli in iz kakršnega koli razloga spremeni. Bistvene spremembe bodo objavljene v aplikaciji PrizeLoop in na našem spletnem mestu. Nadaljnje sodelovanje po spremembah pomeni sprejetje spremenjenih pravil.</p>
+</main>
+<footer><p>Nakup ni potreben. Imeti moraš vsaj 18 let in biti na dovoljeni lokaciji v ZDA. Nagradna igra ne velja tam, kjer jo prepoveduje zakon. Apple ni sponzor te nagradne igre in z njo nima nobene povezave.</p><p>Upravljavec aplikacije PrizeLoop je Amer Saleemi. <a href="rules.html">Uradna pravila</a> · <a href="terms.html">Pogoji uporabe</a> · <a href="privacy.html">Pravilnik o zasebnosti</a></p></footer>
+</body>
+</html>

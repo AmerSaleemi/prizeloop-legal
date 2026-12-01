@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany súkromia PrizeLoop</title>
+<meta name="description" content="Aké údaje aplikácia PrizeLoop zhromažďuje a prečo.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Domov</a><a href="rules.html">Pravidlá</a><a href="terms.html">Podmienky</a><a href="privacy.html" aria-current="page">Súkromie</a></nav><details class="languages"><summary>Slovenčina</summary><nav aria-label="Language"><a href="../privacy.html" lang="en" hreflang="en">English</a><a href="../es/privacy.html" lang="es" hreflang="es">Español</a><a href="../fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="../pt/privacy.html" lang="pt" hreflang="pt">Português</a><a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../sv/privacy.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/privacy.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/privacy.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/privacy.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/privacy.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="../it/privacy.html" lang="it" hreflang="it">Italiano</a><a href="../nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/privacy.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/privacy.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/privacy.html" lang="th" hreflang="th">ไทย</a><a href="../ro/privacy.html" lang="ro" hreflang="ro">Română</a><a href="../el/privacy.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/privacy.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/privacy.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/privacy.html" lang="he" hreflang="he">עברית</a><a href="../bg/privacy.html" lang="bg" hreflang="bg">Български</a><a href="../sr/privacy.html" lang="sr" hreflang="sr">Српски</a><a href="../da/privacy.html" lang="da" hreflang="da">Dansk</a><a href="../fi/privacy.html" lang="fi" hreflang="fi">Suomi</a><a href="privacy.html" lang="sk" hreflang="sk" aria-current="page">Slovenčina</a><a href="../nb/privacy.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/privacy.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/privacy.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/privacy.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/privacy.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/privacy.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/privacy.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/privacy.html" lang="et" hreflang="et">Eesti</a><a href="../si/privacy.html" lang="si" hreflang="si">සිංහල</a><a href="../is/privacy.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+<h1>Zásady ochrany súkromia</h1>
+<p class="updated">Posledná aktualizácia: november 2026</p>
+<p class="updated">Toto je slovenský preklad pôvodného dokumentu v anglickom jazyku. Ak sa tieto verzie v čomkoľvek líšia, rozhodujúca je anglická verzia.</p>
+<h2>1. Úvod</h2>
+<p>PrizeLoop (ďalej len „my“, „nás“, „náš“ alebo „Spoločnosť“) prevádzkuje mobilnú aplikáciu PrizeLoop (ďalej len „Služba“). Táto stránka vás informuje o našich zásadách zhromažďovania, používania a zverejňovania osobných údajov pri používaní našej Služby a o možnostiach voľby, ktoré máte v súvislosti s týmito údajmi.</p>
+<h2>2. Zhromažďovanie a používanie informácií</h2>
+<h3>2.1 Informácie, ktoré poskytujete</h3>
+<p>Keď používate PrizeLoop, zhromažďujeme informácie, ako napríklad:</p>
+<ul><li>Dátum narodenia</li><li>Geografická poloha (krajina a štát)</li><li>Anonymný identifikátor relácie</li><li>Herná aktivita a informácie o žreboch</li></ul>
+<h3>2.2 Informácie na overenie totožnosti</h3>
+<p>Ak vyhráte, zhromažďujeme minimum kontaktných informácií potrebných na kontrolu žiadosti a zabezpečenie platby, medzi ktoré patria:</p>
+<ul><li>Celé meno</li><li>E-mailová adresa, na ktorú sa posiela platba cez PayPal a na ktorú vám píšeme v súvislosti s vašou žiadosťou</li></ul>
+<p>Táto aplikácia neprijíma, neuchováva ani neposiela e-mailom obrázky úradných dokladov totožnosti. Ak bude v budúcej verzii potrebné zabezpečené overenie totožnosti, vykoná ho zverejnený externý poskytovateľ overovania a tieto zásady sa aktualizujú skôr, ako tento poskytovateľ dostane údaje účastníkov.</p>
+<h3>2.3 Automaticky zhromažďované informácie</h3>
+<p>Keď používate PrizeLoop, automaticky prijímame a zaznamenávame informácie, medzi ktoré patria:</p>
+<ul><li>Informácie o zariadení (model, verzia operačného systému)</li><li>Jazyk, v ktorom sa aplikácia zobrazuje, aby vám správy a upozornenia prichádzali v tomto jazyku</li><li>V zariadeniach s Androidom jednosmerný kód vytvorený z identifikátora, ktorý Android prideľuje tejto aplikácii vo vašom zariadení (pozri článok 4)</li><li>IP adresa a informácie o sieti</li><li>Spôsoby používania a interakcie s funkciami</li><li>Údaje o zobrazení a dokončení reklám</li></ul>
+<h2>3. Používanie údajov</h2>
+<p>PrizeLoop používa zhromaždené údaje na rôzne účely:</p>
+<ul><li>Na poskytovanie a udržiavanie Služby</li><li>Na overenie oprávnenosti na žrebovania a žiadosti</li><li>Na spracovanie výhier a výplat</li><li>Na predchádzanie podvodom a presadzovanie našich podmienok</li><li>Na zlepšovanie a prispôsobenie vášho zážitku</li><li>Na plnenie zákonných povinností</li></ul>
+<h2>4. Uchovávanie údajov</h2>
+<p>PrizeLoop uchováva osobné údaje iba tak dlho, ako je to potrebné na účely opísané v týchto Zásadách ochrany súkromia. Vaše údaje o oprávnenosti (dátum narodenia a štát) sa uchovávajú, kým Službu používate. Záznamy o žrebovaniach a hre sa spravidla vymažú do 90 dní. Záznamy o žiadostiach a výplatách sa uchovávajú až sedem rokov na splnenie požiadaviek daňového a finančného výkazníctva. PrizeLoop nezhromažďuje ani neuchováva obrázky úradných dokladov totožnosti.</p>
+<p>Na iPhone sa váš identifikátor hráča a údaje o oprávnenosti uchovávajú aj v zabezpečenom úložisku vášho zariadenia, aby ste po odstránení a opätovnej inštalácii aplikácie neprišli o svoje výhry. Odstránia sa pri vymazaní zariadenia.</p>
+<p>V zariadení s Androidom, aby ste po odstránení a opätovnej inštalácii aplikácie neprišli o svoje výhry, PrizeLoop uchováva spolu s vaším záznamom hráča jednosmerný kód vytvorený z identifikátora, ktorý Android prideľuje tejto aplikácii vo vašom zariadení. Samotný identifikátor sa nám nikdy neposiela. Po opätovnej inštalácii sa tento kód a váš dátum narodenia použijú na vaše priradenie k vášmu predchádzajúcemu hráčovi. Kód sa nepoužíva na reklamu a po vymazaní zariadenia sa už nezhoduje.</p>
+<h2>5. Bezpečnosť údajov</h2>
+<p>Bezpečnosť vašich údajov je pre nás dôležitá, no žiadny spôsob prenosu cez internet ani spôsob elektronického uchovávania nie je 100 % bezpečný. PrizeLoop na ochranu vašich údajov používa komerčne primerané opatrenia vrátane šifrovaných pripojení, úložiska s riadeným prístupom a pravidelných záloh, no nemôže zaručiť ich absolútnu bezpečnosť. Neposielajte obrázky úradných dokladov totožnosti cez aplikáciu ani e-mailom.</p>
+<h2>6. Geografické obmedzenia</h2>
+<p>PrizeLoop je dostupný iba osobám s pobytom v Spojených štátoch, okrem štátov Florida, New York, Rhode Island, Montana, Connecticut, California a New Jersey. Na účasť musíte mať najmenej 18 rokov.</p>
+<h2>7. Služby tretích strán</h2>
+<p>PrizeLoop poskytuje každej z týchto služieb iba to, čo potrebuje na svoju časť práce:</p>
+<ul><li>Google AdMob zobrazuje dobrovoľné reklamy s odmenou a potvrdzuje, keď je niektorá dokončená</li><li>IPinfo dostáva vašu IP adresu, aby zistil vašu krajinu a štát</li><li>Render hosťuje server PrizeLoop a jeho databázu</li><li>Expo doručuje upozornenia push, ak ich povolíte</li><li>PayPal dostáva meno a e-mailovú adresu výhercu, aby mohol poslať platbu</li></ul>
+<p>Reklamný softvér Google v aplikácii zhromažďuje identifikátor zariadenia (v systéme Android reklamný identifikátor), vašu IP adresu a informácie o tom, ako používate reklamy a ako aplikácia funguje. Google to používa na reklamu, meranie a predchádzanie podvodom podľa vlastných zásad ochrany súkromia. PrizeLoop žiada od Google iba neprispôsobené reklamy.</p>
+<p>Ak PrizeLoop pridá poskytovateľa overovania totožnosti alebo akúkoľvek inú službu, ktorá dostáva údaje účastníkov, tieto zásady sa aktualizujú skôr, ako táto služba údaje dostane.</p>
+<h2>8. Vaše práva</h2>
+<p>V závislosti od miesta, kde sa nachádzate, môžete mať v súvislosti so svojimi osobnými údajmi určité práva vrátane práva na prístup k svojim informáciám, ich opravu alebo vymazanie. Ak chcete tieto práva uplatniť, kontaktujte nás na adrese uvedenej nižšie.</p>
+<h2>9. Kontaktujte nás</h2>
+<p>Ak máte akékoľvek otázky k týmto Zásadám ochrany súkromia, kontaktujte nás na timeofnothing@gmail.com. Zaväzujeme sa s vami spolupracovať pri riešení akýchkoľvek obáv týkajúcich sa súkromia.</p>
+</main>
+<footer><p>Nákup nie je potrebný. Musíš mať aspoň 18 rokov a byť na oprávnenom mieste v USA. Súťaž je neplatná tam, kde ju zakazuje zákon. Apple nie je sponzorom tejto súťaže o ceny ani sa na nej nijako nepodieľa.</p><p>PrizeLoop prevádzkuje Amer Saleemi. <a href="rules.html">Oficiálne pravidlá</a> · <a href="terms.html">Podmienky používania</a> · <a href="privacy.html">Zásady ochrany súkromia</a></p></footer>
+</body>
+</html>

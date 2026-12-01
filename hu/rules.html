@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrizeLoop – Hivatalos játékszabályzat</title>
+<meta name="description" content="A PrizeLoop nyereményjáték hivatalos játékszabályzata.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Kezdőlap</a><a href="rules.html" aria-current="page">Játékszabályzat</a><a href="terms.html">Feltételek</a><a href="privacy.html">Adatvédelem</a></nav><details class="languages"><summary>Magyar</summary><nav aria-label="Language"><a href="../rules.html" lang="en" hreflang="en">English</a><a href="../es/rules.html" lang="es" hreflang="es">Español</a><a href="../fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="../pt/rules.html" lang="pt" hreflang="pt">Português</a><a href="../de/rules.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/rules.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/rules.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/rules.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../sv/rules.html" lang="sv" hreflang="sv">Svenska</a><a href="../hi/rules.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/rules.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/rules.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/rules.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/rules.html" lang="ru" hreflang="ru">Русский</a><a href="../it/rules.html" lang="it" hreflang="it">Italiano</a><a href="../nl/rules.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/rules.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/rules.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/rules.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/rules.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/rules.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/rules.html" lang="th" hreflang="th">ไทย</a><a href="../ro/rules.html" lang="ro" hreflang="ro">Română</a><a href="../el/rules.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/rules.html" lang="cs" hreflang="cs">Čeština</a><a href="rules.html" lang="hu" hreflang="hu" aria-current="page">Magyar</a><a href="../he/rules.html" lang="he" hreflang="he">עברית</a><a href="../bg/rules.html" lang="bg" hreflang="bg">Български</a><a href="../sr/rules.html" lang="sr" hreflang="sr">Српски</a><a href="../da/rules.html" lang="da" hreflang="da">Dansk</a><a href="../fi/rules.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/rules.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/rules.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/rules.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/rules.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/rules.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/rules.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/rules.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/rules.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/rules.html" lang="et" hreflang="et">Eesti</a><a href="../si/rules.html" lang="si" hreflang="si">සිංහල</a><a href="../is/rules.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+<h1>PrizeLoop játékszabályzat</h1>
+<p class="updated">Hivatalos nyereményjáték-szabályzat. Utolsó frissítés: 2026. november</p>
+<p class="updated">Ez a szöveg az angol nyelvű eredeti dokumentum magyar fordítása. Ha a két szöveg között eltérés van, az angol nyelvű változat az irányadó.</p>
+<h2>1. Szervező</h2>
+<p>A PrizeLoop nyereményjátékot (a „Nyereményjáték”) Amer Saleemi, a PrizeLoop üzemeltetője (a „Szervező”) szervezi és bonyolítja le.</p>
+<h3>Apple nem szervező:</h3>
+<p>Apple Inc. nem szervezője ennek a Nyereményjátéknak, és semmilyen módon nem vesz részt benne. Apple nem felel a Nyereményjátékért, annak nyereményeiért vagy lebonyolításáért. A Nyereményjátékkal kapcsolatos minden kérdést, észrevételt vagy panaszt a Szervezőhöz kell intézni, nem pedig Apple felé.</p>
+<h3>Elérhetőség:</h3>
+<ul><li>Szervező: Amer Saleemi, a PrizeLoop üzemeltetője</li><li>E-mail: timeofnothing@gmail.com</li></ul>
+<h2>2. Részvételi jogosultság</h2>
+<p>A Nyereményjátékban az Egyesült Államok azon jogszerű lakosai vehetnek részt, akik a nevezés időpontjában betöltötték a 18. életévüket. A PrizeLoop alkalmazottai, tisztségviselői és igazgatói, valamint közvetlen családtagjaik és a velük egy háztartásban élők nem vehetnek részt.</p>
+<h3>Kizárt államok:</h3>
+<p>Az alábbi államok ki vannak zárva: Florida, New York, Rhode Island, Montana, Connecticut, California és New Jersey.</p>
+<p>Minden résztvevőnek érvényes születési dátumot kell megadnia, és meg kell felelnie az állami és szövetségi lakóhelyi feltételeknek. A földrajzi jogosultságot IP-címen alapuló ország- és államellenőrzéssel ellenőrizzük.</p>
+<h2>3. Vásárlás nem szükséges</h2>
+<p>A RÉSZVÉTELHEZ VAGY A NYERÉSHEZ NEM SZÜKSÉGES SEMMILYEN VÁSÁRLÁS VAGY FIZETÉS. A jogosult résztvevő egy ingyenes nevezést kap, amikor úgy dönt, hogy csatlakozik egy nyitott folyamatos sorsoláshoz. Egy jutalmazott reklám végignézése nem kötelező, és extra nevezéseket adhat; az ingyenes nevezéshez soha nem szükséges.</p>
+<h2>4. A nevezés módja</h2>
+<h3>Ingyenes nevezés:</h3>
+<p>Minden jogosult résztvevő, aki csatlakozik egy nyitott folyamatos sorsoláshoz, 1 ingyenes nevezést kap. A nevezéshez a résztvevőnek:</p>
+<ul><li>meg kell adnia a születési dátumát</li><li>el kell fogadnia ezt a Hivatalos játékszabályzatot</li><li>meg kell felelnie az IP-címen alapuló földrajzi ellenőrzésnek</li><li>csatlakoznia kell az aktuális folyamatos sorsoláshoz</li></ul>
+<h3>Extra nevezések:</h3>
+<p>A résztvevők folyamatos sorsolási időszakonként 25 extra nevezést szerezhetnek egy jutalmazott reklám végignézésével. Folyamatos sorsolási időszakonként legfeljebb 1 végignézett reklám számít. Egy játékos nevezéseinek legnagyobb száma egy folyamatos sorsolásban: 26 (1 ingyenes + 25 extra egy reklámért).</p>
+<h2>5. A sorsolás menete</h2>
+<h3>Folyamatos sorsolások:</h3>
+<p>A Nyereményjáték folyamatos, egymást követő sorsolások rendjében működik. Minden folyamatos sorsolás 30 másodpercig tart. A nyerteseket egyenként, véletlenszerűen sorsoljuk ki az adott sorsolási időszak nevezései közül. Minden húzásnál minden még bent lévő nevezésnek egyenlő esélye van a kiválasztásra, így minél több nevezése van egy résztvevőnek, annál nagyobb az esélye a nyerésre. Ha egy résztvevőt kiválasztottak, a többi nevezése abban a sorsolásban már nem vesz részt, így egy résztvevő egy sorsolásban legfeljebb egy nyereményt nyerhet.</p>
+<h3>A nyertesek kiválasztása:</h3>
+<p>A nyerteseket minden 30 másodperces folyamatos sorsolási időszak végén a Szervező véletlenszerű kiválasztási algoritmusa automatikusan választja ki. A nyerés esélye a beérkezett jogosult nevezések számától függ.</p>
+<h3>Minimális nyeremény:</h3>
+<p>Ha egy sorsolásban legalább egy, a hirdetési szolgáltató által ellenőrzött, végignézett jutalmazott reklámot beszámítottak, és a sorsolás végén a nyereményalap kevesebb egy centnél ($0.01), a Szervező a különbözetet saját forrásaiból kiegészíti, így a sorsolás nyereményalapja egy cent lesz. Egy nyertest kiválasztunk, aki ezt a centet kapja, és ebből a sorsolásból semmi nem kerül át a következőbe. A Szervező a minimális nyereményt bármikor módosíthatja vagy megszüntetheti; a módosítás nem érinti a már lezárult sorsolásokat.</p>
+<h3>Nyertes nélküli sorsolások:</h3>
+<p>A nyereményt egész centekben fizetjük ki. Az a sorsolás, amelyben nincs jogosult nevezés, nyertes nélkül zárul. Az a sorsolás sem zárul nyertessel, amelyre a minimális nyeremény nem vonatkozik, és amelynek nyereményalapja a sorsolás végén kevesebb egy centnél. Mindkét esetben a sorsoláshoz beszámított reklámbevétel átkerül a következő sorsolás nyereményalapjába.</p>
+<h2>6. A nyeremények szerkezete és elosztása</h2>
+<h3>Nyereményalap:</h3>
+<p>A PrizeLoop minden végignézett jutalmazott reklámot a Szervező által meghatározott, rögzített becsült értéken számít be. A becslés óvatos, és alacsonyabb lehet annál az összegnél, amelyet a hirdető fizet. A beszámított érték 90%-a a nyereményalapba kerül, 10%-át pedig a Szervező tartja meg működési és adminisztratív költségekre. A becsült érték módosítása csak a módosítás után induló sorsolásokra vonatkozik. A nyereményalapban ezen kívül csak a Szervező saját pénze lehet, az 5. pontban leírt Minimális nyeremény szerint.</p>
+<h3>A nyeremények elosztása:</h3>
+<ul><li>A nyereményalap 50%-a a Fődíj nyertesét illeti (sorsolásonként 1 nyertes)</li><li>A nyereményalap 50%-a egyenlő arányban oszlik meg a mellékdíjak nyertesei között (sorsolásonként a jogosult résztvevők körülbelül 10%-a, lefelé kerekítve, és ha lehetséges, legalább 1)</li></ul>
+<p>A minimális nyereményt kivéve a nyeremények tényleges dollárösszege a keletkezett reklámbevételtől függ, és sorsolásról sorsolásra változik. A Szervező fenntartja a jogot, hogy a nyeremények elosztásának százalékos arányait módosítsa, ha működési vagy jogi körülmények ezt szükségessé teszik.</p>
+<h2>7. Jogosultság hiánya és újrasorsolás</h2>
+<p>A PrizeLoop a nyertes kiválasztása után nem tart újrasorsolást. Ha egy nyertesről kiderül, hogy nem jogosult, vagy nem nyújtja be az igénylését az igénylési határidőn belül, a nyeremény elvész, és helyette más nyertest nem választunk.</p>
+<h2>8. A nyertesek értesítése és az igénylési határidő</h2>
+<p>A nyerteseket a PrizeLoop alkalmazásban értesítjük. A nyerteseknek az értesítéstől számított 7 naptári napon belül be kell nyújtaniuk az első igénylésüket. A benyújtott igénylés nyitva marad, amíg a kézi ellenőrzés folyamatban van. Az értesítéstől számított 7 naptári napon belül nem igényelt nyeremények elvesznek.</p>
+<h2>9. Személyazonosság-ellenőrzés</h2>
+<p>A nyertesektől a kifizetés előtt kérhetjük, hogy vegyenek részt egy kézi személyazonossági és jogosultsági ellenőrzésben. Ez a folyamat a következőket foglalhatja magában:</p>
+<ul><li>a teljes hivatalos név megadása</li><li>ellenőrzés a PrizeLoop kézi ellenőrző csapata által</li><li>a fennálló jogosultság megerősítése</li></ul>
+<p>A PrizeLoop nem gyűjt hatósági személyazonosító iratokról készült képeket sem ebben az alkalmazásban, sem e-mailben. Ha biztonságos személyazonosság-ellenőrzésre van szükség, a PrizeLoop egy megnevezett, külső szolgáltató által üzemeltetett ellenőrzést vesz igénybe az alkalmazáson kívül. A személyazonosság ellenőrzése a csalás megelőzését és a vonatkozó jogszabályoknak való megfelelést szolgálja. Ha a nyertes a kért ellenőrzést nem végzi el, a nyeremény elveszhet.</p>
+<h2>10. A nyeremények kifizetése</h2>
+<p>A jóváhagyott nyereményeket játékosonként összesítjük. Amint egy játékos jóváhagyott összesített egyenlege eléri az alkalmazásban feltüntetett kifizetési küszöböt (jelenleg $5.00), a PrizeLoop PayPalon keresztül elküldi a kifizetést az igénylés során megadott e-mail-címre. A kifizetéseket kézzel indítjuk; a PrizeLoop arra törekszik, hogy a jóváhagyott nyereményeket mielőbb kifizesse, de meghatározott kifizetési időt nem garantál. A Szervező nem felel a nyeremény átvételével vagy kifizetésével kapcsolatos adókért, levonásokért és díjakért.</p>
+<h3>Adózási felelősség:</h3>
+<p>A nyertesek felelnek a nyereményeket terhelő minden szövetségi, állami és helyi adóért. Az adóbevallás a vonatkozó jogszabályoknak megfelelően történik. A $600 értéket meghaladó nyeremények esetén a nyertesektől adóazonosító adatokat (W-9 nyomtatványt) kérhetünk.</p>
+<h2>11. Általános feltételek</h2>
+<p>A Nyereményjátékra történő nevezéssel a résztvevők vállalják, hogy:</p>
+<ul><li>betartják az összes vonatkozó szövetségi, állami és helyi jogszabályt</li><li>betartják ezt a Hivatalos játékszabályzatot</li><li>nem használnak botokat, szkripteket vagy automatizálást tisztességtelen előny szerzésére</li><li>nem vesznek részt egynél több játékosként a nyerési esélyeik növelése érdekében</li><li>nem próbálják VPN-nel vagy más eszközzel megkerülni a földrajzi korlátozásokat</li></ul>
+<p>Ezen feltételek megsértése kizárást, a nyeremények elvesztését és adott esetben jogi lépéseket vonhat maga után.</p>
+<h2>12. Szavatosság kizárása és a felelősség korlátozása</h2>
+<p>A PRIZELOOP SZOLGÁLTATÁST ÉS A NYEREMÉNYJÁTÉKOT „ADOTT ÁLLAPOTÁBAN”, BÁRMIFÉLE KIFEJEZETT VAGY HALLGATÓLAGOS SZAVATOSSÁG NÉLKÜL BIZTOSÍTJUK. A SZERVEZŐ NEM SZAVATOLJA, HOGY A SZOLGÁLTATÁS VAGY A NYEREMÉNYJÁTÉK MEGSZAKÍTÁSMENTES, HIBAMENTES VAGY BIZTONSÁGOS LESZ.</p>
+<p>A JOGSZABÁLYOK ÁLTAL MEGENGEDETT LEGTELJESEBB MÉRTÉKBEN A SZERVEZŐ SEMMILYEN ESETBEN NEM FELEL SEMMILYEN KÖZVETETT, JÁRULÉKOS, KÜLÖNLEGES, KÖVETKEZMÉNYI VAGY BÜNTETŐ JELLEGŰ KÁRÉRT, IDEÉRTVE AZ ELMARADT HASZNOT IS, MÉG AKKOR SEM, HA AZ ILYEN KÁROK LEHETŐSÉGÉRE FIGYELMEZTETTÉK.</p>
+<p>A SZERVEZŐ E SZABÁLYZAT SZERINTI TELJES FELELŐSSÉGE NEM HALADHATJA MEG AZ EGYETLEN FOLYAMATOS SORSOLÁSBAN KIOSZTOTT NYEREMÉNYEK TELJES ÉRTÉKÉT.</p>
+<h2>13. Jogviták rendezése</h2>
+<p>A Nyereményjátékból eredő minden jogvitát kötelező erejű választottbírósági eljárásban kell rendezni, az American Arbitration Association szabályai szerint. A választottbírósági eljárás helye Austin, Texas. Mindegyik fél maga viseli ügyvédi díjait és költségeit, kivéve, ha jogszabály másként rendelkezik.</p>
+<h2>14. Irányadó jog</h2>
+<p>Erre a Hivatalos játékszabályzatra Texas állam jogszabályai az irányadók, és azokkal összhangban kell értelmezni, a kollíziós jogi elvekre való tekintet nélkül.</p>
+<h2>15. Adatvédelem</h2>
+<p>Személyes adatait a PrizeLoop Adatvédelmi tájékoztatója szerint gyűjtjük és használjuk. Adatkezelési gyakorlatunkról bővebben az Adatvédelmi tájékoztatóban olvashat.</p>
+<h2>16. A módosítás joga</h2>
+<p>A Szervező fenntartja a jogot, hogy ezt a Hivatalos játékszabályzatot bármikor és bármilyen okból módosítsa. A lényeges változásokat a PrizeLoop alkalmazásban és a weboldalunkon tesszük közzé. Ha a résztvevő a változások után is részt vesz a játékban, azzal elfogadja a módosított szabályzatot.</p>
+</main>
+<footer><p>Vásárlás nem szükséges. Legalább 18 évesnek kell lenned, és az USA egy jogosult helyén kell tartózkodnod. Érvénytelen ott, ahol jogszabály tiltja. Apple nem szervezője ennek a nyereményjátéknak, és semmilyen módon nem vesz részt benne.</p><p>A PrizeLoop üzemeltetője Amer Saleemi. <a href="rules.html">Hivatalos játékszabályzat</a> · <a href="terms.html">Felhasználási feltételek</a> · <a href="privacy.html">Adatvédelmi tájékoztató</a></p></footer>
+</body>
+</html>

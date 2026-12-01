@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regler för PrizeLoop</title>
+<meta name="description" content="De officiella reglerna för PrizeLoops utlottning.">
+<style>
+:root{--bg:#ffffff;--ink:#111827;--soft:#4b5563;--line:#e5e7eb;--brand:#1d4ed8;--card:#f8fafc}
+@media (prefers-color-scheme:dark){:root{--bg:#070f1e;--ink:#e5e7eb;--soft:#94a3b8;--line:#1e293b;--brand:#60a5fa;--card:#0f1a2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--soft);text-decoration:none;margin-left:16px;font-size:15px}
+nav a:first-child{margin-left:0}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
+a{color:var(--brand)}
+h1{font-size:32px;line-height:1.2;margin:34px 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:17px;margin:20px 0 4px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+.updated{color:var(--soft);font-style:italic;margin-bottom:8px}
+.lede{font-size:20px;color:var(--soft);margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:13px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:44px;padding-top:16px;padding-bottom:40px}
+nav a{white-space:nowrap;display:inline-block}
+details.languages{flex-basis:100%;font-size:14px;color:var(--soft)}
+details.languages summary{cursor:pointer;display:inline-block;padding:2px 0}
+details.languages nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+details.languages nav a{margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">PrizeLoop</a><nav><a href="index.html">Hem</a><a href="rules.html" aria-current="page">Officiella regler</a><a href="terms.html">Villkor</a><a href="privacy.html">Integritet</a></nav><details class="languages"><summary>Svenska</summary><nav aria-label="Language"><a href="../rules.html" lang="en" hreflang="en">English</a><a href="../es/rules.html" lang="es" hreflang="es">Español</a><a href="../fr/rules.html" lang="fr" hreflang="fr">Français</a><a href="../pt/rules.html" lang="pt" hreflang="pt">Português</a><a href="../de/rules.html" lang="de" hreflang="de">Deutsch</a><a href="../ja/rules.html" lang="ja" hreflang="ja">日本語</a><a href="../ko/rules.html" lang="ko" hreflang="ko">한국어</a><a href="../zh/rules.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="rules.html" lang="sv" hreflang="sv" aria-current="page">Svenska</a><a href="../hi/rules.html" lang="hi" hreflang="hi">हिन्दी</a><a href="../bn/rules.html" lang="bn" hreflang="bn">বাংলা</a><a href="../ur/rules.html" lang="ur" hreflang="ur">اردو</a><a href="../ar/rules.html" lang="ar" hreflang="ar">العربية</a><a href="../ru/rules.html" lang="ru" hreflang="ru">Русский</a><a href="../it/rules.html" lang="it" hreflang="it">Italiano</a><a href="../nl/rules.html" lang="nl" hreflang="nl">Nederlands</a><a href="../id/rules.html" lang="id" hreflang="id">Indonesia</a><a href="../pl/rules.html" lang="pl" hreflang="pl">Polski</a><a href="../vi/rules.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../tr/rules.html" lang="tr" hreflang="tr">Türkçe</a><a href="../zt/rules.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../th/rules.html" lang="th" hreflang="th">ไทย</a><a href="../ro/rules.html" lang="ro" hreflang="ro">Română</a><a href="../el/rules.html" lang="el" hreflang="el">Ελληνικά</a><a href="../cs/rules.html" lang="cs" hreflang="cs">Čeština</a><a href="../hu/rules.html" lang="hu" hreflang="hu">Magyar</a><a href="../he/rules.html" lang="he" hreflang="he">עברית</a><a href="../bg/rules.html" lang="bg" hreflang="bg">Български</a><a href="../sr/rules.html" lang="sr" hreflang="sr">Српски</a><a href="../da/rules.html" lang="da" hreflang="da">Dansk</a><a href="../fi/rules.html" lang="fi" hreflang="fi">Suomi</a><a href="../sk/rules.html" lang="sk" hreflang="sk">Slovenčina</a><a href="../nb/rules.html" lang="nb" hreflang="nb">Norsk</a><a href="../hr/rules.html" lang="hr" hreflang="hr">Hrvatski</a><a href="../ka/rules.html" lang="ka" hreflang="ka">ქართული</a><a href="../lt/rules.html" lang="lt" hreflang="lt">Lietuvių</a><a href="../sq/rules.html" lang="sq" hreflang="sq">Shqip</a><a href="../sl/rules.html" lang="sl" hreflang="sl">Slovenščina</a><a href="../lv/rules.html" lang="lv" hreflang="lv">Latviešu</a><a href="../et/rules.html" lang="et" hreflang="et">Eesti</a><a href="../si/rules.html" lang="si" hreflang="si">සිංහල</a><a href="../is/rules.html" lang="is" hreflang="is">Íslenska</a></nav></details></header>
+<main>
+<h1>Regler för PrizeLoop</h1>
+<p class="updated">Officiella regler för utlottningen. Senast uppdaterad: november 2026</p>
+<p class="updated">Detta är en svensk översättning av originaldokumentet på engelska. Om versionerna skiljer sig åt gäller den engelska versionen.</p>
+<h2>1. Arrangör</h2>
+<p>Utlottningen PrizeLoop (&quot;Utlottningen&quot;) arrangeras och administreras av Amer Saleemi, som driver PrizeLoop (&quot;Arrangören&quot;).</p>
+<h3>Apple är varken arrangör eller sponsor:</h3>
+<p>Apple Inc. är varken arrangör eller sponsor för denna Utlottning och är inte på något sätt inblandat i den. Apple ansvarar inte för Utlottningen, dess priser eller dess administration. Alla frågor, synpunkter och klagomål om Utlottningen ska riktas till Arrangören, inte till Apple.</p>
+<h3>Kontaktuppgifter:</h3>
+<ul><li>Arrangör: Amer Saleemi, som driver PrizeLoop</li><li>E-post: timeofnothing@gmail.com</li></ul>
+<h2>2. Behörighet</h2>
+<p>Utlottningen är öppen för personer som är lagligen bosatta i USA och som är 18 år eller äldre när de deltar. Anställda, befattningshavare och styrelseledamöter i PrizeLoop samt deras närmaste familjemedlemmar och hushållsmedlemmar får inte delta.</p>
+<h3>Undantagna delstater:</h3>
+<p>Följande delstater är undantagna: Florida, New York, Rhode Island, Montana, Connecticut, California och New Jersey.</p>
+<p>Alla deltagare måste ange ett giltigt födelsedatum och uppfylla delstatliga och federala bosättningskrav. Geografisk behörighet kontrolleras genom IP-baserade kontroller av land och delstat.</p>
+<h2>3. Inget köp krävs</h2>
+<p>INGET KÖP ELLER BETALNING KRÄVS FÖR ATT DELTA ELLER VINNA. En behörig deltagare som väljer att gå med i en öppen löpande dragning får en gratislott. Att titta på en annons med belöning till slut är frivilligt och kan ge bonuslotter; det krävs aldrig för att få gratislotten.</p>
+<h2>4. Så deltar du</h2>
+<h3>Gratislott:</h3>
+<p>Varje behörig deltagare som väljer att gå med i en öppen löpande dragning får 1 gratislott. För att delta måste deltagaren:</p>
+<ul><li>Ange sitt födelsedatum</li><li>Godkänna dessa officiella regler</li><li>Klara den IP-baserade geografiska kontrollen</li><li>Välja att gå med i den pågående löpande dragningen</li></ul>
+<h3>Bonuslotter:</h3>
+<p>Deltagare kan få 25 bonuslotter per löpande dragningsperiod genom att titta på en annons med belöning till slut. Högst 1 annons som visats till slut per löpande dragningsperiod. Högsta antal lotter per spelare i en löpande dragning: 26 (1 gratislott + 25 bonuslotter från en annons).</p>
+<h2>5. Så går dragningen till</h2>
+<h3>Löpande dragningar:</h3>
+<p>Utlottningen pågår enligt ett schema med kontinuerliga löpande dragningar. Varje löpande dragning pågår i 30 sekunder. Vinnarna dras en i taget, slumpmässigt, bland lotterna i den dragningsperioden. Vid varje urval har varje återstående lott samma chans att väljas, så ju fler lotter en deltagare har, desto större är deltagarens chans att vinna. När en deltagare har valts deltar deltagarens övriga lotter inte längre i den dragningen, så en deltagare kan vinna högst ett pris per dragning.</p>
+<h3>Val av vinnare:</h3>
+<p>Vinnarna väljs automatiskt av Arrangörens algoritm för slumpmässigt urval när varje löpande dragningsperiod på 30 sekunder avslutas. Chansen att vinna beror på antalet behöriga lotter som har kommit in.</p>
+<h3>Minsta prisbelopp:</h3>
+<p>Om minst en annons med belöning som visats till slut, verifierad av annonsleverantören, har räknats i en dragning och prispotten för den dragningen är mindre än en cent ($0.01) när dragningen avslutas, lägger Arrangören till mellanskillnaden ur egna medel så att prispotten för den dragningen blir en cent. En vinnare väljs och får den centen, och ingenting förs över från den dragningen till nästa. Arrangören kan när som helst ändra eller avsluta det minsta prisbeloppet; en ändring påverkar inte en dragning som redan har avslutats.</p>
+<h3>Dragningar utan vinnare:</h3>
+<p>Ett pris betalas ut i hela cent. En dragning utan behöriga lotter har ingen vinnare. En dragning där det minsta prisbeloppet inte gäller, och vars prispott är mindre än en cent när dragningen avslutas, har inte heller någon vinnare. I båda fallen förs de annonsintäkter som räknats för dragningen över till prispotten i nästa dragning.</p>
+<h2>6. Prisstruktur och fördelning</h2>
+<h3>Prispott:</h3>
+<p>PrizeLoop räknar varje annons med belöning som visats till slut till ett fast uppskattat värde som Arrangören bestämmer. Uppskattningen är försiktigt satt och kan vara lägre än det belopp som en annonsör betalar. 90 % av det räknade värdet går till prispotten, och 10 % behålls av Arrangören för drifts- och administrationskostnader. En ändring av det uppskattade värdet gäller endast dragningar som börjar efter ändringen. De enda andra pengarna i en prispott är Arrangörens egna, enligt bestämmelsen om minsta prisbelopp i avsnitt 5.</p>
+<h3>Fördelning av priser:</h3>
+<ul><li>50 % av prispotten går till vinnaren av huvudpriset (1 vinnare per dragning)</li><li>50 % av prispotten delas lika mellan vinnarna av mindre priser (cirka 10 % av de behöriga deltagarna per dragning, avrundat nedåt, minst 1 när det är möjligt)</li></ul>
+<p>Bortsett från det minsta prisbeloppet beror prisernas faktiska belopp i dollar på hur mycket annonsintäkter som genereras och varierar från dragning till dragning. Arrangören förbehåller sig rätten att justera procentsatserna för prisfördelningen om drifts- eller rättsliga omständigheter kräver det.</p>
+<h2>7. Bristande behörighet och omdragningar</h2>
+<p>PrizeLoop gör inga omdragningar efter att en vinnare har valts. Om en vinnare befinns sakna behörighet, eller inte skickar in en begäran inom tiden för att hämta ut priset, går priset förlorat och ingen ersättande vinnare väljs.</p>
+<h2>8. Meddelande till vinnare och tid för att hämta ut priset</h2>
+<p>Vinnare meddelas i PrizeLoop-appen. Vinnare måste skicka in sin första begäran inom 7 kalenderdagar från meddelandet. När en begäran har skickats in förblir den öppen medan den manuella granskningen pågår. Priser som inte hämtas ut inom 7 kalenderdagar från meddelandet går förlorade.</p>
+<h2>9. Identitetskontroll</h2>
+<p>Vinnare kan behöva genomgå en manuell granskning av identitet och behörighet före utbetalning. Granskningen kan omfatta:</p>
+<ul><li>Att uppge fullständigt juridiskt namn</li><li>Granskning av PrizeLoops team för manuell kontroll</li><li>Att bekräfta fortsatt behörighet</li></ul>
+<p>PrizeLoop samlar inte in bilder av id-handlingar i den här appen eller via e-post. Om en säker identitetskontroll krävs använder PrizeLoop en namngiven extern leverantör av identitetskontroll utanför appen. Identitetskontroller görs för att förhindra bedrägeri och säkerställa att tillämplig lag följs. Om en begärd kontroll inte genomförs kan priset gå förlorat.</p>
+<h2>10. Utbetalning av priser</h2>
+<p>Godkända vinster läggs ihop för varje spelare. När en spelares sammanlagda godkända saldo når den gräns för utbetalning som visas i appen (för närvarande $5.00), skickar PrizeLoop betalningen med PayPal till den e-postadress som angavs i begäran. Utbetalningar görs manuellt; PrizeLoop strävar efter att betala ut godkända vinster snabbt men garanterar ingen viss tidpunkt för betalningen. Arrangören ansvarar inte för skatter, källskatt eller avgifter i samband med att priser tas emot eller betalas ut.</p>
+<h3>Ansvar för skatt:</h3>
+<p>Vinnare ansvarar för alla federala, delstatliga och lokala skatter på priser. Skatterapportering sker i enlighet med tillämplig lag. Vinnare kan behöva lämna skatteuppgifter (blankett W-9) för priser med ett värde över $600.</p>
+<h2>11. Allmänna villkor</h2>
+<p>Genom att delta i Utlottningen förbinder sig deltagarna att:</p>
+<ul><li>Följa alla tillämpliga federala, delstatliga och lokala lagar</li><li>Följa dessa officiella regler</li><li>Inte använda bottar, skript eller automatisering för att få otillbörliga fördelar</li><li>Inte delta som mer än en spelare för att öka chansen att vinna</li><li>Inte försöka kringgå geografiska begränsningar med VPN eller på annat sätt</li></ul>
+<p>Brott mot dessa villkor kan leda till diskvalificering, förverkade priser och rättsliga åtgärder när det är lämpligt.</p>
+<h2>12. Friskrivning och ansvarsbegränsning</h2>
+<p>TJÄNSTEN PRIZELOOP OCH UTLOTTNINGEN TILLHANDAHÅLLS I BEFINTLIGT SKICK (&quot;AS IS&quot;) UTAN GARANTIER AV NÅGOT SLAG, VARKEN UTTRYCKLIGA ELLER UNDERFÖRSTÅDDA. ARRANGÖREN GARANTERAR INTE ATT TJÄNSTEN ELLER UTLOTTNINGEN KOMMER ATT VARA FRI FRÅN AVBROTT, FELFRI ELLER SÄKER.</p>
+<p>I DEN STÖRSTA UTSTRÄCKNING SOM LAGEN TILLÅTER ÄR ARRANGÖREN UNDER INGA OMSTÄNDIGHETER ANSVARIG FÖR INDIREKTA SKADOR, TILLFÄLLIGA SKADOR, SÄRSKILDA SKADOR, FÖLJDSKADOR ELLER STRAFFSKADESTÅND, INKLUSIVE UTEBLIVEN VINST, ÄVEN OM ARRANGÖREN HAR UPPLYSTS OM MÖJLIGHETEN TILL SÅDANA SKADOR.</p>
+<p>ARRANGÖRENS SAMMANLAGDA ANSVAR ENLIGT DESSA REGLER SKA INTE ÖVERSTIGA DET SAMMANLAGDA VÄRDET AV DE PRISER SOM DELATS UT I EN ENSKILD LÖPANDE DRAGNING.</p>
+<h2>13. Tvistlösning</h2>
+<p>Tvister som uppstår i samband med Utlottningen ska avgöras genom bindande skiljeförfarande enligt reglerna för American Arbitration Association. Skiljeförfarandet ska äga rum i Austin, Texas. Varje part står för sina egna advokatarvoden och kostnader, utom när lagen kräver något annat.</p>
+<h2>14. Tillämplig lag</h2>
+<p>Dessa officiella regler lyder under och ska tolkas i enlighet med lagarna i delstaten Texas, utan hänsyn till dess lagvalsregler.</p>
+<h2>15. Integritet</h2>
+<p>Dina personuppgifter samlas in och används i enlighet med PrizeLoops integritetspolicy. Läs integritetspolicyn för mer information om hur vi hanterar uppgifter.</p>
+<h2>16. Rätt till ändringar</h2>
+<p>Arrangören förbehåller sig rätten att när som helst och av vilket skäl som helst ändra dessa officiella regler. Väsentliga ändringar publiceras i PrizeLoop-appen och på vår webbplats. Den som fortsätter att delta efter ändringarna godkänner de ändrade reglerna.</p>
+</main>
+<footer><p>Inget köp krävs. Du måste vara minst 18 år och befinna dig på en godkänd plats i USA. Ogiltigt där det är förbjudet. Apple är inte sponsor för och inte inblandat i den här utlottningen.</p><p>PrizeLoop drivs av Amer Saleemi. <a href="rules.html">Officiella regler</a> · <a href="terms.html">Användarvillkor</a> · <a href="privacy.html">Integritetspolicy</a></p></footer>
+</body>
+</html>
